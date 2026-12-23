@@ -1,9 +1,8 @@
-// Client pages: header video, edits grouped by category (from assets/portfolio.js), reveal + one-video-at-a-time.
+// Client pages: header video, filterable gallery of the edits (from assets/portfolio.js), reveal animations.
 (function () {
   const PF = window.PF;
   const main = document.querySelector('main[data-client]');
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const fmtName = { v: '9:16', h: '16:9', s: '1:1' };
   const ytLoop = (id, start) => `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&loop=1&playlist=${id}&rel=0&modestbranding=1&playsinline=1${start ? '&start=' + start : ''}`;
   const frameTag = (src, title) => `<iframe src="${src}" title="${esc(title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
 
@@ -35,32 +34,30 @@
       }
     }
 
-    // ---- edits grouped by each video's main category; tidy rows per format; newest first ----
-    const out = document.getElementById('clientEdits'), jump = document.getElementById('jump');
-    const groups = window.CATEGORIES.map(c => ({ c, items: mine.filter(v => v.cats[0] === c.id).sort(PF.byNewest) })).filter(g => g.items.length);
-    jump.innerHTML = groups.map((g, i) => `<a href="#cat-${g.c.id}"><b>0${i + 1}</b>${esc(g.c.label)}<i>${g.items.length}</i></a>`).join('');
-    const media = v => `<div class="pf-box" data-id="${v.id}" data-brand="${esc(v.brand)}" tabindex="0" role="button" aria-label="Play ${esc(v.title)}"><img class="pf-poster" src="${PF.poster(v)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="facade-play">▶</span></div>`;
-    const cardHtml = v => `
-      <article class="edit ${v.fmt}${v.star ? ' feature' : ''} reveal">
-        <div class="edit-media">${media(v)}<span class="edit-year">${v.year}</span></div>
-        <div class="edit-info"><span class="chip">${esc([v.kind, v.kind.includes(':') ? '' : fmtName[v.fmt], v.dur].filter(Boolean).join(' · '))}</span><h3>${esc(v.title)}</h3><p>${esc(v.desc)}</p>
-        ${v.client !== key || v.brand !== C[key].name ? `<span class="edit-brand">${esc(v.brand)}</span>` : ''}
-        <div class="skills">${v.skills.map(s => `<span>${esc(s)}</span>`).join('')}</div></div>
-      </article>`;
-    const rows = items => ['v', 's', 'h'].map(f => {
-      const these = items.filter(v => v.fmt === f);
-      return these.length ? `<div class="edits edits-${f}">${these.map(cardHtml).join('')}</div>` : '';
-    }).join('');
-    out.innerHTML = groups.map((g, gi) => `<div class="cat-group" id="cat-${g.c.id}">
-        <div class="cat-group-head reveal"><span class="cat-num">0${gi + 1} / ${String(g.items.length).padStart(2, '0')}</span><h3>${esc(g.c.label)}</h3><p>${esc(g.c.blurb)}</p><a href="cc-home#${g.c.id}" class="cat-all">All ${esc(g.c.short)} work ↗</a></div>
-        ${rows(g.items)}</div>`).join('');
+    // ---- edits: the same staggered gallery and filter buttons as the home page (assets/gallery.js) ----
+    const $ = id => document.getElementById(id), tabs = $('catTabs'), brands = new Set(mine.map(v => v.brand));
+    const count = id => id === 'all' ? mine.length : mine.filter(v => v.cats.includes(id)).length;
+    const cats = window.CATEGORIES.filter(c => count(c.id));
+    const talk = '<a class="g-cta" href="#contact"><b>Yours could be next.</b><span>LET\'S TALK ↓</span></a>';
+    const g = PF.gallery({
+      gallery: $('gallery'), more: $('showMore'), count: $('showCount'), top: $('edits'),
+      meta: v => `<span class="g-desc">${esc(v.desc)}</span>`, metaText: v => v.desc,
+      tiles: cat => {
+        const c = cats.find(x => x.id === cat);
+        const all = `<a class="g-cta dark" href="cc-home#${c ? c.id : 'portfolio'}"><b>${c ? `More ${esc(c.short)} work.` : 'More work from every client.'}</b><span>SEE ALL ↗</span></a>`;
+        return [talk, all];
+      }
+    });
+    const show = cat => {
+      tabs.querySelectorAll('.cat-tab').forEach(b => { const on = b.dataset.cat === cat; b.classList.toggle('active', on); b.setAttribute('aria-selected', on); });
+      const items = mine.filter(v => cat === 'all' || v.cats.includes(cat)).sort(PF.best);
+      g.show(cat, PF.interleave(items, brands.size > 2 ? v => v.brand : v => v.fmt));      // mixes brands (agencies) or formats
+    };
+    if (cats.length > 1) tabs.innerHTML = PF.tabsHtml(cats, count); else tabs.remove();
+    tabs.addEventListener('click', e => { const b = e.target.closest('.cat-tab'); if (b) show(b.dataset.cat); });
+    show('all');
   }
 
-  // edits play inside their own card: silent preview on hover, full video with sound on click (no popup)
-  if (main && window.PORTFOLIO) {
-    const byId = {}; window.PORTFOLIO.forEach(v => byId[v.id] = v);
-    document.querySelectorAll('.pf-box').forEach(b => PF.attach(b, byId[b.dataset.id]));
-  }
   // channel playlist embeds (The Shofs, Mimi's Play Lab) load in place when clicked
   document.addEventListener('click', e => {
     const b = e.target.closest('.yt-embed'); if (!b) return;

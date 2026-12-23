@@ -64,3 +64,9 @@ The edit reads some clips from `_build\web-clips`, so keep that folder. After a 
 ## Video standard
 Every video plays muted on hover and plays in its card on click. Playing and fullscreen videos always show the whole picture
 (`object-fit: contain`): that rule lives in one place, in `assets/portfolio.js`, so new pages and videos follow it automatically.
+
+## Gallery
+The home page and the client pages share one gallery: `assets/gallery.js` + `assets/gallery.css`. Client pages build their filter buttons from
+the categories of their own videos, so adding a video to `assets/portfolio.js` is enough.
+Thumbnails are `assets/img/<id>.jpg`: pick a frame with a clear face or product, not mid-animation. After replacing one, raise `imgV` in
+`assets/portfolio.js` (and the `?v=` on the client cards in `cc-home.html`).

@@ -31,11 +31,11 @@ window.CLIENTS = {
 };
 window.PORTFOLIO = [
   // ---------- Kuya Rap ----------
-  { id: 'kr-freelancers-2027', client: 'kr', brand: 'Kuya Rap', cats: ['youtube'], fmt: 'h', yt: 'nVY7PiPAb20', dur: '16:06', kind: 'YouTube long-form', year: 2026, star: true,
+  { id: 'kr-freelancers-2027', client: 'kr', brand: 'Kuya Rap', cats: ['youtube'], fmt: 'h', img: 1, yt: 'nVY7PiPAb20', dur: '16:06', kind: 'YouTube long-form', year: 2026, star: true,
     title: 'How much do Filipino freelancers really earn?', desc: 'Pay-range charts, platform logos and bold title cards turn freelance income data into a story.', skills: ['Charts', 'Title cards', 'Motion graphics'] },
-  { id: 'kr-mp2-lock', client: 'kr', brand: 'Kuya Rap', cats: ['youtube'], fmt: 'h', yt: 'zw4ElbjCAFQ', dur: '7:09', kind: 'YouTube long-form', year: 2026, star: true,
+  { id: 'kr-mp2-lock', client: 'kr', brand: 'Kuya Rap', cats: ['youtube'], fmt: 'h', img: 1, yt: 'zw4ElbjCAFQ', dur: '7:09', kind: 'YouTube long-form', year: 2026, star: true,
     title: 'Scared of the MP2 5-year lock? Do this instead', desc: 'Animated account cards and laddering timelines explain a savings strategy step by step.', skills: ['Explainer animation', 'Split layouts', 'Emphasis captions'] },
-  { id: 'kr-passive-income-30k', client: 'kr', brand: 'Kuya Rap', cats: ['youtube'], fmt: 'h', yt: 'a6fBAOtBh28', dur: '8:30', kind: 'YouTube long-form', year: 2026,
+  { id: 'kr-passive-income-30k', client: 'kr', brand: 'Kuya Rap', cats: ['youtube'], fmt: 'h', img: 1, yt: 'a6fBAOtBh28', dur: '8:30', kind: 'YouTube long-form', year: 2026,
     title: 'Build real passive income on a ₱30K salary', desc: 'A framed talking head with animated lists, icons and dividend graphics.', skills: ['Infographics', 'Lists'] },
   { id: 'kr-elevatepay', client: 'kr', brand: 'ElevatePay', cats: ['youtube', 'ads'], fmt: 'h', img: 1, dur: '0:08', kind: 'Sponsor segment', year: 2026,
     title: 'ElevatePay — app mockup', desc: 'Custom kinetic type and a phone UI mockup showing a USD to PHP conversion.', skills: ['Brand deal', 'UI mockup', 'Kinetic type'] },
@@ -55,19 +55,19 @@ window.PORTFOLIO = [
     title: 'Murder Mystery Night', desc: 'Opens on a fake newspaper front page, then cuts to a deadpan “crime scene” to sell a café event.', skills: ['Concept', 'Graphics', 'Comedic timing'] },
   { id: 'sh-glasses', client: 'sh', brand: 'The Shofs', cats: ['organic'], fmt: 'v', img: 1, dur: '0:38', kind: 'Family Reel', year: 2025,
     title: 'Mimi gets glasses', desc: 'A family moment in 40 seconds — from “guess what?” to the big reveal.', skills: ['Storytelling', 'Pacing'] },
-  { id: 'sh-arfid', client: 'sh', brand: 'The Shofs', cats: ['youtube'], fmt: 'h', yt: 'MEKGSz6WkIo', dur: '24:09', kind: 'YouTube long-form', year: 2025, star: true,
+  { id: 'sh-arfid', client: 'sh', brand: 'The Shofs', cats: ['youtube'], fmt: 'h', img: 1, yt: 'MEKGSz6WkIo', dur: '24:09', kind: 'YouTube long-form', year: 2025, star: true,
     title: 'My ARFID recovery journey', desc: 'A 24-minute personal story about 30 years of living with a fear of food — paced with care, honest and warm.', skills: ['Long-form story', 'Sensitive topic', 'Brand partnership'] },
-  { id: 'sh-pancakes', client: 'sh', brand: 'The Shofs', cats: ['youtube'], fmt: 'h', yt: 'Q1aiVn5lq3E', dur: '8:05', kind: 'YouTube vlog', year: 2025,
+  { id: 'sh-pancakes', client: 'sh', brand: 'The Shofs', cats: ['youtube'], fmt: 'h', img: 1, yt: 'Q1aiVn5lq3E', dur: '8:05', kind: 'YouTube vlog', year: 2025,
     title: 'Hubby gave me baby #3 with these pancakes', desc: 'A playful couple vlog built around a pancake breakfast, with comedic timing and music cues.', skills: ['Vlog edit', 'Comedic timing', 'Music'] },
 
   // ---------- Mimi's Play Lab (most-viewed videos on the channel) ----------
-  { id: 'mp-radish', client: 'mp', brand: "Mimi's Play Lab", cats: ['youtube'], fmt: 'h', yt: '-bAlIlyJSzQ', dur: '7:15', kind: 'Kids YouTube', year: 2026, star: true,
+  { id: 'mp-radish', client: 'mp', brand: "Mimi's Play Lab", cats: ['youtube'], fmt: 'h', img: 1, yt: '-bAlIlyJSzQ', dur: '7:15', kind: 'Kids YouTube', year: 2026, star: true,
     title: 'Will our radish survive? Daily plant challenge', desc: 'The channel’s most-watched video: a day-by-day growing challenge with playful sound effects and pop-up graphics.', skills: ['Kids pacing', 'SFX', 'Graphics'] },
-  { id: 'mp-skydiving', client: 'mp', brand: "Mimi's Play Lab", cats: ['youtube'], fmt: 'h', yt: 'IUXpnHaGqoc', dur: '7:01', kind: 'Kids YouTube', year: 2026,
+  { id: 'mp-skydiving', client: 'mp', brand: "Mimi's Play Lab", cats: ['youtube'], fmt: 'h', img: 1, yt: 'IUXpnHaGqoc', dur: '7:01', kind: 'Kids YouTube', year: 2026,
     title: 'The ultimate spring break fun — sky diving', desc: 'Indoor sky diving turned into a high-energy adventure with music hits and reaction moments.', skills: ['Energy', 'Music', 'Reactions'] },
-  { id: 'mp-peppa', client: 'mp', brand: "Mimi's Play Lab", cats: ['youtube'], fmt: 'h', yt: 'BXknVW4Kdss', dur: '6:30', kind: 'Kids YouTube', year: 2025,
+  { id: 'mp-peppa', client: 'mp', brand: "Mimi's Play Lab", cats: ['youtube'], fmt: 'h', img: 1, yt: 'BXknVW4Kdss', dur: '6:30', kind: 'Kids YouTube', year: 2025,
     title: 'Peppa Pig playground fun!', desc: 'A theme-park day out shaped into a story for young viewers, with bright titles and sound design.', skills: ['Storytelling', 'Titles', 'Sound design'] },
-  { id: 'mp-train', client: 'mp', brand: "Mimi's Play Lab", cats: ['youtube'], fmt: 'h', yt: 'HPXSWjdRgxY', dur: '7:33', kind: 'Kids YouTube', year: 2025,
+  { id: 'mp-train', client: 'mp', brand: "Mimi's Play Lab", cats: ['youtube'], fmt: 'h', img: 1, yt: 'HPXSWjdRgxY', dur: '7:33', kind: 'Kids YouTube', year: 2025,
     title: '18 hours on a train ride to Orlando', desc: 'A long journey cut down to the fun parts — time jumps, maps and kid-friendly pacing.', skills: ['Travel vlog', 'Time jumps', 'Maps'] },
 
   // ---------- Banks Capital (Banks Academy · Gottlebe) ----------
@@ -87,6 +87,10 @@ window.PORTFOLIO = [
     title: 'Gottlebe — client interview with Barbara', desc: 'A remote two-way interview with a student from the USA: split-screen layouts, yellow captions and a clean story arc from first doubt to first results.', skills: ['Interview edit', 'Split screen', 'Captions'] },
   { id: 'bc-musikschule', client: 'bc', brand: 'Banks Academy', cats: ['organic'], fmt: 'v', img: 1, dur: '2:17', kind: 'Instagram Reel', year: 2026, star: true,
     title: 'Musikschule — Marina’s story', desc: 'Comment call-outs, an animated revenue counter and an app-store mockup turn a sit-down story into a scroll-stopper.', skills: ['Captions', 'Motion graphics', 'Pacing'] },
+  { id: 'bc-gottlebe-pod-teilnehmer', client: 'bc', brand: 'Gottlebe', cats: ['podcast', 'youtube'], fmt: 'h', img: 1, yt: '8UpBZ3JMcOo', dur: '31:54', kind: 'Podcast · full episode', year: 2026, star: true,
+    title: 'Das haben die erfolgreichsten Teilnehmer im Gottlebe Mentoring gemeinsam', desc: 'A full two-person episode on what the most successful mentoring participants have in common.', skills: ['Podcast', 'Long-form'] },
+  { id: 'bc-gottlebe-pod-freiheit', client: 'bc', brand: 'Gottlebe', cats: ['podcast', 'youtube'], fmt: 'h', img: 1, yt: 't1wcszBXmMw', dur: '20:39', kind: 'Podcast · full episode', year: 2026,
+    title: '15 Jahre im 9-5 und dann finanzielle Freiheit mit Mitte 40', desc: 'A full episode on leaving a 9-to-5 after 15 years and reaching financial freedom in the mid-40s.', skills: ['Podcast', 'Long-form'] },
   { id: 'bc-podcast', client: 'bc', brand: 'Banks Academy', cats: ['podcast', 'interview'], fmt: 'h', img: 1, dur: '1:15', kind: 'Podcast · excerpt', year: 2026, star: true,
     title: 'Banks Academy Podcast', desc: 'A 35-minute two-person garden podcast, cut across the wide and single shots.', skills: ['Multi-cam', 'Dialogue edit', 'Audio'] },
   { id: 'bc-marina-story', client: 'bc', brand: 'Banks Academy', cats: ['youtube', 'interview'], fmt: 'h', gd: '16Ml8KHKfYgUYx0s0anVbm-jMVBQR7prz', cdn: 1, img: 1, dur: '13:00', kind: 'Documentary', year: 2026, star: true,
@@ -111,7 +115,7 @@ window.PORTFOLIO = [
     title: 'Longevity tip — Instagram Reel', desc: 'Short-form health advice with clean captions and B-roll for the brand’s Instagram.', skills: ['Captions', 'B-roll'] },
 
   // ---------- Recruit Society (via Banks Capital) ----------
-  { id: 'rs-eltern', client: 'rs', brand: 'Recruit Society', cats: ['youtube'], fmt: 'h', yt: 'qzdOri5Ywdw', dur: '6:19', kind: 'YouTube long-form', year: 2026, star: true,
+  { id: 'rs-eltern', client: 'rs', brand: 'Recruit Society', cats: ['youtube'], fmt: 'h', img: 1, yt: 'qzdOri5Ywdw', dur: '6:19', kind: 'YouTube long-form', year: 2026, star: true,
     title: '“Meine Eltern hielten diesen Job für unmöglich”', desc: 'A personal story about an unexpected career, told with archive photos, captions and a warm grade.', skills: ['Storytelling', 'Captions', 'Color'] },
   { id: 'bc-recruit-mograph', client: 'rs', brand: 'Recruit Society', cats: ['organic', 'podcast'], fmt: 'v', gd: '12umpfx74vGSyrkC5XMI2mz1ki-u5IW5S', cdn: 1, img: 1, dur: '0:25', kind: 'Podcast reel', year: 2026, star: true,
     title: 'Recruit Society — podcast clip reel', desc: 'A podcast moment turned into a Reel with an animated waveform, chat bubbles, a battery meter and a weekly calendar.', skills: ['Motion graphics', 'Captions', 'Podcast clip'] },
@@ -159,7 +163,7 @@ window.PORTFOLIO = [
     title: 'Y-Caps — “They are so hard to tell”', desc: 'A red-screen hook, icon cards and hands-on product shots for a pill-bottle startup.', skills: ['Hook', 'Product shots'] },
   { id: 'ry-gldt-pro', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['organic'], fmt: 'v', img: 1, gd: '1Vqgzxzpr6qRRoQXpjDGyad4MFhwDGvDb', cdn: 1, kind: 'Organic Reel', year: 2025,
     title: 'Getting your dog professionally trained', desc: 'An educational Reel answering the big question owners ask before booking.', skills: ['Education', 'Captions'] },
-  { id: 'ry-scaled-200k', client: 'ry', brand: 'Ryze Media', cats: ['youtube', 'ads'], fmt: 'h', yt: 'qtqKFVSzSjE', dur: '13:32', kind: 'YouTube long-form', year: 2025, star: true,
+  { id: 'ry-scaled-200k', client: 'ry', brand: 'Ryze Media', cats: ['youtube', 'ads'], fmt: 'h', img: 1, yt: 'qtqKFVSzSjE', dur: '13:32', kind: 'YouTube long-form', year: 2025, star: true,
     title: 'How we scaled clients to $200K/month with paid ads', desc: 'Case studies and the strategy behind them — results screens, ad examples and motion graphics that make the numbers easy to follow.', skills: ['Case studies', 'Motion graphics', 'Long-form'] },
   { id: 'ry-michael-intro', client: 'ry', brand: 'Ryze Media', cats: ['youtube'], fmt: 'h', gd: '1wtnQpDGy-DqUuOyDEL5D2nFHrIXbf02E', cdn: 1, img: 1, kind: 'Course intro', year: 2025,
     title: 'Ryze Media — course introduction', desc: 'Neon number graphics and chapter cards for an organic-content and paid-ads course.', skills: ['Course edit', 'Graphics'] },
@@ -169,6 +173,8 @@ window.PORTFOLIO = [
     title: 'Titan Lending Group — “Tired of work?”', desc: 'A podcast-set recruiting ad with a bold red hook and an aerial map moment.', skills: ['Hook text', 'Map graphic'] },
   { id: 'ry-titan-coaching', client: 'ry', brand: 'Titan Lending Group', cats: ['ads'], fmt: 's', gd: '1Gi1SjwsYZyfkkA-LT0LNSHvWLVgGNAHI', cdn: 1, img: 1, dur: '0:16', kind: 'Meta ad · 1:1', year: 2024,
     title: 'Titan Lending Group — coaching ad', desc: 'Gold kinetic titles, a glowing income counter and a logo build.', skills: ['Kinetic titles', 'Counter'] },
+  { id: 'ry-gldt-first-dog', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast', 'youtube'], fmt: 'h', img: 1, yt: 'LhqhhCOoGnw', dur: '29:14', kind: 'Podcast · full episode', year: 2025, star: true,
+    title: 'First Time Dog Owner? Come Chat with Us!', desc: 'A full podcast episode for people bringing home their first dog.', skills: ['Podcast', 'Long-form'] },
   { id: 'ry-gldt-podcast', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast'], fmt: 'h', img: 1, gd: '15m-LOaFWTLNZYVZbRT8ahHIQo8GfQmV1', cdn: 1, kind: 'Podcast · full episode', year: 2024, star: true,
     title: 'Great Lakes Dog Training Podcast', desc: 'A full multi-camera podcast episode with the trainers — cut, mixed and graded end to end.', skills: ['Multi-cam', 'Audio mix', 'Color'] },
   { id: 'ry-gldt-clip1', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast', 'organic'], fmt: 'v', img: 1, gd: '1kECJUgjtxEmckijDosvL0P_vvcmPxhTY', cdn: 1, kind: 'Podcast clip', year: 2024,
@@ -226,9 +232,10 @@ window.PORTFOLIO = [
 /* helpers shared by the home page and the client pages */
 window.PF = {
   root: '',
+  imgV: 2,                          // raise this after replacing any picture in assets/img, so visitors get the new one
   cdn: 'https://carl-videos.cjbelardo-creatives.workers.dev/',                                     // Cloudflare R2 public bucket URL, e.g. 'https://pub-xxxx.r2.dev/' (entries with cdn: 1 play from here)
   poster(v) {
-    if (v.img) return this.root + 'assets/img/' + v.id + '.jpg';
+    if (v.img) return this.root + 'assets/img/' + v.id + '.jpg?v=' + this.imgV;
     if (v.yt) return 'https://i.ytimg.com/vi/' + v.yt + '/hqdefault.jpg';
     if (v.gd) return 'https://drive.google.com/thumbnail?id=' + v.gd + '&sz=w' + (v.fmt === 'h' ? 960 : 640);
     return '';
