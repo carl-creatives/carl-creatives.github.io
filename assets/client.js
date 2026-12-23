@@ -51,7 +51,9 @@
     const show = cat => {
       tabs.querySelectorAll('.cat-tab').forEach(b => { const on = b.dataset.cat === cat; b.classList.toggle('active', on); b.setAttribute('aria-selected', on); });
       const items = mine.filter(v => cat === 'all' || v.cats.includes(cat)).sort(PF.best);
-      g.show(cat, PF.interleave(items, brands.size > 2 ? v => v.brand : v => v.fmt));      // mixes brands (agencies) or formats
+      const mixed = PF.interleave(items, brands.size > 2 ? v => v.brand : v => v.fmt);      // mixes brands (agencies) or formats
+      const first = ((C[key].first || {})[cat] || []).map(id => mixed.find(v => v.id === id)).filter(Boolean);      // hand-picked, see CLIENTS
+      g.show(cat, first.concat(mixed.filter(v => !first.includes(v))));
     };
     if (cats.length > 1) tabs.innerHTML = PF.tabsHtml(cats, count); else tabs.remove();
     tabs.addEventListener('click', e => { const b = e.target.closest('.cat-tab'); if (b) show(b.dataset.cat); });

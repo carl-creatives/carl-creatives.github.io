@@ -26,7 +26,8 @@ window.CLIENTS = {
   bc: { name: 'Banks Capital',       page: 'cc-banks-capital',      years: '2025 – 2026' },
   lp: { name: 'Longevity Protokoll', page: 'cc-longevity-protokoll', years: '2025 – 2026', parent: 'bc' },
   rs: { name: 'Recruit Society',     page: 'cc-recruit-society',    years: '2026', parent: 'bc' },
-  ry: { name: 'Ryze Digital Media',  page: 'cc-ryze-digital-media', years: '2024 – 2025' },
+  ry: { name: 'Ryze Digital Media',  page: 'cc-ryze-digital-media', years: '2024 – 2025',
+        first: { ads: ['ry-titan-tired', 'ry-ycaps-ad3', 'ry-gldt-playoffs', 'ry-ycaps-ad1'] } },      // shown first under that button on the client page
   fc: { name: 'Fitness creator',     page: '',                                years: '2025' }
 };
 window.PORTFOLIO = [
