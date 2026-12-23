@@ -340,3 +340,6 @@ if (location.protocol === 'file:') document.addEventListener('click', e => {
   const base = icon.getAttribute('href'), set = () => icon.setAttribute('href', base + (dark.matches ? '&dark' : '&light'));
   set(); if (dark.addEventListener) dark.addEventListener('change', set);
 })();
+
+/* videos and pictures opened in their own tab also get the tab icon (see sw.js) */
+if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});

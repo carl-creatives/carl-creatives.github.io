@@ -74,3 +74,8 @@ Thumbnails are `assets/img/<id>.jpg`: pick a frame with a clear face or product,
 ## Browser tab icon
 `assets/brand/favicon.svg` holds both color sets: Night cut in light mode, Orange and white in dark mode. The two PNGs (older browsers,
 phone home screens) cannot switch, so they are Orange and white. After a change, raise `?v=` on the icon links in every `cc-*.html`.
+
+## Opening a file in its own tab
+A bare video or picture has no tab icon, so both hosts wrap it in a small page with the logo when it is opened directly:
+`sw.js` for files on this site, and the Worker in `_build/r2-worker` for the video server (deploy with `npx wrangler deploy` in that
+folder). Videos playing inside the pages are not affected.
