@@ -127,6 +127,8 @@ html,body{overflow-x:clip}
 .cat-inner a:hover{border-color:var(--text);color:var(--text)}.cat-inner a.active{background:var(--text);color:var(--bg)}
 .cat-inner a b{font:500 9px "DM Mono",monospace;color:var(--accent);margin-left:5px;vertical-align:1px}.cat-inner a.active b{color:#F7B48B}
 section[id]{scroll-margin-top:118px}
+.cta-side{display:flex;flex-direction:column;align-items:flex-end;gap:26px;flex:none}.cta-logo{display:block;width:clamp(96px,10vw,132px);height:auto}
+@media(max-width:760px){.cta-side{align-items:flex-start;gap:8px;margin-top:22px}.cta-logo{width:68px}}
 </style>
 <link rel="stylesheet" href="assets/gallery.css?v=20261223f">
 </head>
@@ -238,7 +240,7 @@ section[id]{scroll-margin-top:118px}
 
 <section id="contact" style="border-bottom:0"><div class="wrap"><div class="cta-panel reveal">
 <div><div class="eyebrow">Have a project in mind?</div><h2>Let's make something worth watching.</h2><p>Need a consistent editing partner for your channel, brand, or next campaign? Let's talk about what you're building.</p></div>
-<a class="btn" href="mailto:cjbelardo.creatives@gmail.com?subject=Video%20Editing%20Inquiry">EMAIL ME ↗</a>
+<div class="cta-side"><img class="cta-logo" src="assets/brand/mark-light.svg" alt="" width="72" height="77"><a class="btn" href="mailto:cjbelardo.creatives@gmail.com?subject=Video%20Editing%20Inquiry">EMAIL ME ↗</a></div>
 </div></div></section>
 </main>
 <footer><div class="wrap footer-inner">
