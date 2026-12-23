@@ -44,7 +44,7 @@ window.PORTFOLIO = [
 
   // ---------- The Shofs ----------
   { id: 'sh-whose-job', client: 'sh', brand: 'The Shofs', cats: ['organic'], fmt: 'v', img: 1, ig: 'https://www.instagram.com/reel/DYw_1GUNSi6/', dur: '1:23', kind: 'Instagram Reel', year: 2026, star: true,
-    title: 'Whose job is it?', desc: 'A quick-fire chore quiz between mom and daughter, with an on-screen score, big captions and a punchline ending.', skills: ['Hook title', 'On-screen score', 'Captions'] },
+    title: 'Whose job is it?', stat: '1.5M+ views · 210K+ likes', desc: '1.5M+ views and 210K+ likes on Instagram. A quick-fire chore quiz between mom and daughter, with an on-screen score, big captions and a punchline ending.', skills: ['Hook title', 'On-screen score', 'Captions'] },
   { id: 'sh-cafe-owners', client: 'sh', brand: 'Karmic Grounds', cats: ['organic'], fmt: 'v', img: 1, dur: '0:54', kind: 'Behind the scenes', year: 2026, star: true,
     title: 'Another week as café owners', desc: 'Run-and-gun B-roll stitched into a week behind the counter at Karmic Grounds.', skills: ['B-roll', 'Voice-led edit'] },
   { id: 'sh-winter-drinks', client: 'sh', brand: 'Karmic Grounds', cats: ['organic'], fmt: 'v', img: 1, dur: '0:51', kind: 'Product launch', year: 2026,
@@ -97,7 +97,7 @@ window.PORTFOLIO = [
     title: 'Marina answers your FAQ', desc: 'A 23-minute Q&A built around Instagram question cards and a calm, natural grade.', skills: ['Q&A format', 'Question cards', 'Color'] },
 
   // ---------- Longevity Protokoll (via Banks Capital) ----------
-  { id: 'lp-anti-aging', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube'], fmt: 'h', gd: '1pscewvDbyoyKzVdf0EpltNBKGlF-0e06', cdn: 1, kind: 'YouTube long-form', year: 2025, star: true,
+  { id: 'lp-anti-aging', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube'], fmt: 'h', img: 1, gd: '1pscewvDbyoyKzVdf0EpltNBKGlF-0e06', cdn: 1, kind: 'YouTube long-form', year: 2025, star: true,
     title: 'The no. 1 anti-aging food', desc: 'A science explainer with animated diagrams and clean lower thirds that make the research easy to follow.', skills: ['Science explainer', 'Animation', 'Motion graphics'] },
   { id: 'lp-skin', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube'], fmt: 'h', gd: '1sb03qjWEx2T6JcTXolzOGMVghDh3LLZi', cdn: 1, kind: 'YouTube long-form', year: 2026,
     title: 'Younger skin — what actually works', desc: 'Studies, product visuals and on-screen summaries for a long-form skin-health video.', skills: ['Explainer', 'Graphics', 'Pacing'] },

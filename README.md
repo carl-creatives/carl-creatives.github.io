@@ -35,7 +35,8 @@ Google Drive (`gd:`) is only the fallback/poster source now; Drive limits public
    It then shows up in the home-page gallery and on the client page (newest year first) automatically.
 
 ## Gallery order
-"All work" and "Ad Creatives" use the staggered mosaic. Starred (`star: true`) and newest items come first,
+"All work" and "Ad Creatives" use the staggered mosaic: cards are grouped into equal-height blocks and dealt into two
+lanes that end level, so there are no gaps. "Show more" adds one balanced page at a time. Starred (`star: true`) and newest items come first,
 and the list takes turns between clients (or brands, for ads) so no single client fills the top.
 
 ## Client page headers

@@ -148,8 +148,16 @@ section[id]{scroll-margin-top:118px}
 .g-client{display:block;font-size:11px;color:var(--muted);margin-top:5px}.g-card.star .g-client{color:#CFC5BB}
 .g-media.noimg{background:repeating-linear-gradient(135deg,#2c2724 0 14px,#332d29 14px 28px)}.g-media.noimg:before{content:attr(data-brand);position:absolute;left:12px;right:12px;bottom:34px;font:800 20px/1.05 Manrope,sans-serif;letter-spacing:-.05em;color:#F8F1E6}
 .g-year{position:absolute;left:8px;top:8px;font:500 9px "DM Mono",monospace;letter-spacing:.08em;background:rgba(245,240,230,.92);color:#24211E;padding:4px 6px;border-radius:2px}
-.g-mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:6px;column-gap:18px;grid-auto-flow:row dense;align-items:start}
-.g-mosaic .g-card.h{grid-column:span 2}
+.g-mosaic,.g-lane,.g-stack{display:flex;flex-direction:column;gap:18px;min-width:0}
+.g-page,.g-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.g-page.one{grid-template-columns:minmax(0,1fr)}
+.g-lane>*,.g-stack>*{flex:1 1 auto}.g-mosaic .g-card{display:flex;flex-direction:column}.g-mosaic .g-media{flex:1 0 auto}.g-mosaic .g-meta{flex:none}
+.g-stat{display:block;font:500 11px "DM Mono",monospace;letter-spacing:.02em;color:var(--accent);margin-top:6px}
+.g-off{display:none!important}
+.g-cta{display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:linear-gradient(145deg,#F28A4B,#E9652B);color:#292522;border-radius:4px;box-shadow:7px 8px 0 #292522;padding:22px;transition:transform .25s}.g-cta:hover{transform:translateY(-4px)}
+.g-cta b{font:800 30px/1 Manrope,sans-serif;letter-spacing:-.07em}.g-cta span{font:500 11px "DM Mono",monospace;letter-spacing:.1em}
+.g-more{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:38px}.g-more[hidden]{display:none}
+.g-more button{font:500 12px "DM Mono",monospace;letter-spacing:.1em;background:#292522;color:#F8F1E6;border:0;border-radius:3px;padding:17px 30px;cursor:pointer;box-shadow:6px 6px 0 #E9B99A;transition:.2s}.g-more button:hover{background:#E9652B;transform:translateY(-3px)}.g-more button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.g-more span{font:500 10px "DM Mono",monospace;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
 .lb-frame{background:#000;display:block}.lb-frame[hidden],.lb-video video[hidden]{display:none}
 .lb-frame iframe{display:block;width:100%;height:100%;border:0}
 .lb-frame.h{width:min(860px,calc(100vw - 400px));aspect-ratio:16/9}.lb-frame.v{height:min(calc(100vh - 48px),780px);aspect-ratio:9/16}.lb-frame.s{width:min(640px,calc(100vh - 48px),calc(100vw - 420px));aspect-ratio:1/1}
@@ -173,8 +181,8 @@ a.g-client:hover{color:var(--accent)}
 .lb-nav{display:flex;gap:8px}.lb-nav button,.lb-close{font:500 10px "DM Mono",monospace;letter-spacing:.1em;background:none;border:1px solid var(--text);color:var(--text);padding:9px 12px;border-radius:3px;cursor:pointer}
 .lb-nav button:hover,.lb-close:hover{background:var(--text);color:var(--bg)}
 .lb-close{position:fixed;top:18px;right:18px;background:#F5F0E6;z-index:51}
-@media(max-width:1000px){.g-tall{grid-template-columns:repeat(4,minmax(0,1fr))}.g-mosaic{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:560px){.g-mosaic{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}.lb-frame.h,.lb-frame.v,.lb-frame.s{height:auto;width:100%}}
+@media(max-width:1000px){.g-tall{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.g-duo,.g-stack{gap:12px}.lb-frame.h,.lb-frame.v,.lb-frame.s{height:auto;width:100%}}
 @media(max-width:900px){.g-tall{grid-template-columns:repeat(3,minmax(0,1fr))}.g-wide{grid-template-columns:repeat(2,minmax(0,1fr))}.lb-panel,.lb-panel.h{grid-template-columns:1fr;overflow:auto}.lb-video video{max-height:62vh}}
 @media(max-width:560px){.g-tall{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.g-wide{grid-template-columns:1fr}.g-meta strong{font-size:13px}.cat-tab{padding:9px 11px;font-size:10px}.lightbox{padding:10px}.lb-info{padding:20px}}
 @media(prefers-reduced-motion:reduce){.g-card{animation:none}}
@@ -235,7 +243,8 @@ a.g-client:hover{color:var(--accent)}
 <section id="portfolio"><div class="wrap">
 <div class="section-head reveal"><div><div class="eyebrow" id="catEyebrow">Portfolio · All work</div><h2>Pick a format.<br>Press play.</h2></div><p class="section-intro" id="catBlurb">Every edit in one place. Choose a category to see only that kind of work — hover to preview, click to watch with sound.</p></div>
 <div class="cat-tabs" id="catTabs" role="tablist" aria-label="Filter by category"></div>
-<div id="gallery" aria-live="polite"></div>
+<div id="gallery"></div>
+<div class="g-more" hidden><button type="button" id="showMore">SHOW MORE ↓</button><span id="showCount" aria-live="polite"></span></div>
 </div></section>
 
 <section id="work"><div class="wrap">
@@ -303,7 +312,7 @@ a.g-client:hover{color:var(--accent)}
 <a class="brand" href="#home">CARL<span>.</span>CREATIVES</a><span>© <span id="year"></span> Carl Creatives</span>
 <div class="footer-links"><a href="https://www.linkedin.com/in/joshua-belardo/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:cjbelardo.creatives@gmail.com">Email ↗</a></div>
 </div></footer>
-<script src="assets/portfolio.js?v=20261223b"></script>
+<script src="assets/portfolio.js?v=20261223c"></script>
 <script>
 /* ---- Portfolio gallery: category menu, filter tabs, mosaic, hover previews, inline players ---- */
 (function(){
@@ -330,7 +339,12 @@ a.g-client:hover{color:var(--accent)}
   }
   const best = (a, b) => ((b.star ? 1 : 0) - (a.star ? 1 : 0)) || (b.year - a.year);
   function ordered(cat){
-    if (cat === 'all') return interleave(all.slice().sort(best), v => v.client, Object.keys(clients));
+    if (cat === 'all') {
+      const out = interleave(all.slice().sort(best), v => v.client, Object.keys(clients));
+      const a = out.findIndex(v => v.id === 'sh-cafe-owners'), b = out.findIndex(v => v.id === 'ry-michael-ad1');   // hand-placed swap
+      if (a > -1 && b > -1) [out[a], out[b]] = [out[b], out[a]];
+      return out;
+    }
     const items = all.filter(v => v.cats.includes(cat)).sort(best);
     return cat === 'ads' ? interleave(items, v => v.brand) : items.sort(PF.byNewest);
   }
@@ -339,7 +353,7 @@ a.g-client:hover{color:var(--accent)}
     const c = clients[v.client];
     return `<article class="g-card ${v.fmt}${v.star ? ' star' : ''}" data-i="${i}" style="animation-delay:${Math.min(i, 12) * 35}ms">
       <div class="g-media" data-brand="${esc(v.brand)}" tabindex="0" role="button" aria-label="Play ${esc(v.title)}"><img src="${PF.poster(v)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="g-play">▶</span>${v.dur ? `<span class="g-dur">${v.dur}</span>` : ''}<span class="g-year">${v.year}</span></div>
-      <span class="g-meta"><span class="g-chip">${esc(v.kind)} · ${esc(v.brand)}</span><strong>${esc(v.title)}</strong>${c.page ? `<a class="g-client" href="${c.page}" target="_blank" rel="noopener">${esc(c.name)} ↗</a>` : `<span class="g-client">${esc(c.name)}</span>`}</span></article>`;
+      <span class="g-meta"><span class="g-chip">${esc(v.kind)} · ${esc(v.brand)}</span><strong>${esc(v.title)}</strong>${v.stat ? `<em class="g-stat">${esc(v.stat)}</em>` : ""}${c.page ? `<a class="g-client" href="${c.page}" target="_blank" rel="noopener">${esc(c.name)} ↗</a>` : `<span class="g-client">${esc(c.name)}</span>`}</span></article>`;
   }
   function render(cat){
     current = cat;
@@ -352,29 +366,106 @@ a.g-client:hover{color:var(--accent)}
     const bar = document.getElementById('catNav'), act = bar.querySelector('a.active');
     if (act) bar.scrollLeft = act.offsetLeft - (bar.clientWidth - act.offsetWidth) / 2; else bar.scrollLeft = 0;
     if (MOSAIC.includes(cat)) {
-      gallery.innerHTML = `<div class="g-mosaic">${list.map(card).join('')}</div>`;
-      layoutMosaic();
+      wasWide = wideScreen(); drawMosaic(1);
     } else {
+      pages = []; rows = 2;
       const tall = [], wide = [];
       list.forEach((v, i) => (v.fmt === 'h' ? wide : tall).push(card(v, i)));
       gallery.innerHTML =
         (tall.length ? `<div class="g-group"><div class="g-head">VERTICAL &amp; SQUARE — ${tall.length}</div><div class="g-grid g-tall">${tall.join('')}</div></div>` : '') +
         (wide.length ? `<div class="g-group"><div class="g-head">WIDESCREEN — ${wide.length}</div><div class="g-grid g-wide">${wide.join('')}</div></div>` : '');
+      bindCards(gallery); trimGrids();
     }
-    bindCards();
   }
-  /* mosaic: each card spans as many 6px rows as its height needs, so 9:16, 1:1 and 16:9 pieces interlock */
-  function layoutMosaic(){
-    const m = gallery.querySelector('.g-mosaic'); if (!m) return;
-    const cs = getComputedStyle(m), row = parseFloat(cs.gridAutoRows), gap = parseFloat(cs.columnGap);
-    m.querySelectorAll('.g-card').forEach(el => { el.style.gridRowEnd = 'span ' + Math.ceil((el.offsetHeight + gap) / row); });
+  /* ---- gapless mosaic ----
+     Cards are grouped into blocks that are the same height on both sides: one 16:9 card, a pair of 9:16s, a pair of 1:1s,
+     or 9:16 + 1:1 next to 1:1 + 9:16. Blocks are dealt into two lanes so both end level; CSS stretches the last few pixels. */
+  const GAP = 18, wideScreen = () => window.innerWidth > 820;
+  function blocks(items){
+    const out = [], V = [], S = [];
+    const add = (type, ...it) => out.push({ type, it });
+    items.forEach(e => {
+      if (e.v.fmt === 'h') return add('h', e);
+      (e.v.fmt === 'v' ? V : S).push(e);
+      if (V.length >= 2 && S.length >= 2) add('mix', V.shift(), S.shift(), S.shift(), V.shift());
+      else if (V.length >= 2) add('pair', V.shift(), V.shift());
+      else if (S.length >= 2 && !V.length) add('pair', S.shift(), S.shift());
+    });
+    return { out, left: V.concat(S) };
   }
-  let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(layoutMosaic, 120); });
-  if (document.fonts) document.fonts.ready.then(layoutMosaic);
-  /* every card plays in place: silent preview on hover, full video with sound on click (no popup) */
-  function bindCards(){
-    gallery.querySelectorAll('.g-card').forEach(el => PF.attach(el.querySelector('.g-media'), list[+el.dataset.i]));
+  function measure(b, lane){             // estimated height, used only to balance the lanes
+    const one = (lane - GAP) / 2, lines = (e, w) => Math.ceil(e.v.title.length * 7.6 / (w - 26)) * 18;
+    const H = (e, w) => (w - 20) * (e.v.fmt === 'h' ? 9 / 16 : e.v.fmt === 'v' ? 16 / 9 : 1) + 66 + lines(e, w);
+    if (b.type === 'h') return H(b.it[0], lane);
+    if (b.type === 'pair') return Math.max(...b.it.map(e => H(e, one)));
+    if (b.type === 'lone') return H(b.it[0], one);
+    return Math.max(H(b.it[0], one) + H(b.it[1], one), H(b.it[2], one) + H(b.it[3], one)) + GAP;
   }
+  function balance(bs, lane){            // best left/right split: level bottoms first, original order second
+    const h = bs.map(b => measure(b, lane) + GAP), n = bs.length; let best = null;
+    for (let m = 0; m < 1 << (n - 1); m++) {
+      const y = [0, 0], top = []; let slip = 0;
+      for (let i = 0; i < n; i++) { const s = m >> i & 1; top[i] = y[s]; y[s] += h[i]; if (i && top[i] < top[i - 1]) slip += top[i - 1] - top[i]; }
+      const diff = Math.abs(y[0] - y[1]), score = diff + slip * .06;
+      if (!best || score < best.score) best = { score, diff, m };
+    }
+    return best;
+  }
+  function paginate(items){
+    const two = wideScreen(), lane = two ? (gallery.clientWidth - GAP) / 2 : gallery.clientWidth, pages = [];
+    let { out, left } = blocks(items);
+    left.forEach(e => out.push({ type: 'lone', it: [e] }));
+    const size = bs => bs.reduce((s, b) => s + b.it.length, 0);
+    while (out.length) {
+      let pick = null;
+      if (!two) { let k = 1; while (k < out.length && size(out.slice(0, k)) < 8) k++; if (size(out.slice(k)) < 4) k = out.length; pick = { k }; }
+      else if (size(out) <= 18) pick = { k: out.length, ...balance(out, lane) };
+      else for (let k = 5; k <= Math.min(11, out.length); k++) {
+        const c = size(out.slice(0, k)); if (c < 10 || c > 15 || size(out.slice(k)) < 8) continue;
+        const b = balance(out.slice(0, k), lane); if (!pick || b.score < pick.score) pick = { k, ...b };
+      }
+      pick = pick || { k: out.length, ...balance(out, lane) };
+      const bs = out.splice(0, pick.k);
+      const first = pick.m & 1;           // the first video always sits top left
+      pages.push(two ? [bs.filter((_, i) => (pick.m >> i & 1) === first), bs.filter((_, i) => (pick.m >> i & 1) !== first)] : [bs]);
+    }
+    return pages;
+  }
+  const cta = '<a class="g-cta" href="#contact"><b>Yours could be next.</b><span>LET\'S TALK ↗</span></a>';
+  const pageHtml = lanes => `<div class="g-page${lanes.length < 2 ? ' one' : ''}">${lanes.map(l => `<div class="g-lane">${l.map(b => {
+    const c = b.it.map(e => card(e.v, e.i));
+    if (b.type === 'h') return c[0];
+    const sides = b.type === 'mix' ? [c[0] + c[1], c[2] + c[3]] : b.type === 'lone' ? [c[0], cta] : c;
+    return `<div class="g-duo">${sides.map(s => `<div class="g-stack">${s}</div>`).join('')}</div>`;
+  }).join('')}</div>`).join('')}</div>`;
+
+  let pages = [], shown = 1, rows = 2, wasWide = wideScreen();
+  const more = document.getElementById('showMore'), moreCount = document.getElementById('showCount');
+  const bindCards = root => root.querySelectorAll('.g-card').forEach(el => PF.attach(el.querySelector('.g-media'), list[+el.dataset.i]));
+  function updateMore(){
+    const vis = [...gallery.querySelectorAll('.g-card')].filter(c => !c.classList.contains('g-off')).length, done = vis >= list.length;
+    more.parentNode.hidden = done && (pages.length ? shown < 2 : rows <= 2);
+    more.textContent = done ? 'SHOW LESS ↑' : 'SHOW MORE ↓'; more.dataset.done = done ? '1' : '';
+    moreCount.textContent = `Showing ${vis} of ${list.length}`;
+  }
+  function trimGrids(){                  // tidy categories: whole rows only
+    gallery.querySelectorAll('.g-grid').forEach(g => { const n = getComputedStyle(g).gridTemplateColumns.split(' ').length * rows; [...g.children].forEach((c, i) => c.classList.toggle('g-off', i >= n)); });
+    updateMore();
+  }
+  function drawMosaic(n){
+    pages = paginate(list.map((v, i) => ({ v, i }))); shown = Math.min(n, pages.length);
+    gallery.innerHTML = `<div class="g-mosaic">${pages.slice(0, shown).map(pageHtml).join('')}</div>`;
+    bindCards(gallery); updateMore();
+  }
+  more.addEventListener('click', () => {
+    if (more.dataset.done) { if (pages.length) drawMosaic(1); else { rows = 2; trimGrids(); } document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' }); return; }
+    if (!pages.length) { rows += 2; return trimGrids(); }
+    const box = gallery.querySelector('.g-mosaic'); box.insertAdjacentHTML('beforeend', pageHtml(pages[shown++])); bindCards(box.lastElementChild); updateMore();
+  });
+  let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(() => {
+    if (!pages.length) return trimGrids();
+    if (wideScreen() !== wasWide) { wasWide = wideScreen(); drawMosaic(1); }
+  }, 150); });
   // menu + tabs
   function go(cat, scroll){ render(cat); history.replaceState(null, '', cat === 'all' ? '#portfolio' : '#' + cat); if (scroll) document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'}); }
   tabs.addEventListener('click', e => { const b = e.target.closest('.cat-tab'); if (b) go(b.dataset.cat, false); });
