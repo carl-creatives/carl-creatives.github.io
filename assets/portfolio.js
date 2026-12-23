@@ -77,9 +77,9 @@ window.PORTFOLIO = [
     title: 'Gottlebe — “Das stimmt überhaupt nicht”', desc: 'Red title cards, analytics screenshots and a wall of play buttons back up every claim on screen.', skills: ['Title cards', 'Proof graphics', 'Pacing'] },
   { id: 'bc-gottlebe-ad2', client: 'bc', brand: 'Gottlebe', cats: ['ads'], fmt: 'h', gd: '1e-MXKEyaDSW-xjXy-yCtURtlxJLxYWqF', cdn: 1, img: 1, dur: '0:53', kind: 'Meta ad', year: 2026,
     title: 'Gottlebe — “keine hübschen Gesichter”', desc: 'A studio talking head with highlighted captions, a compass metaphor and paper-card inserts.', skills: ['Captions', 'Metaphor B-roll', 'Studio grade'] },
-  { id: 'bc-gottlebe-ad1', client: 'bc', brand: 'Gottlebe', cats: ['ads'], fmt: 'h', gd: '1TgUuwQh5tHSAnnGAJpqkbkhQP7V5Teu9', cdn: 1, kind: 'Meta ad', year: 2026,
+  { id: 'bc-gottlebe-ad1', client: 'bc', brand: 'Gottlebe', cats: ['ads'], fmt: 'h', img: 1, gd: '1TgUuwQh5tHSAnnGAJpqkbkhQP7V5Teu9', cdn: 1, kind: 'Meta ad', year: 2026,
     title: 'Gottlebe — YouTube coaching ad', desc: 'Kinetic typography and animated UI over a studio look, graded for a premium feel.', skills: ['Kinetic type', 'UI animation', 'Color grade'] },
-  { id: 'bc-gottlebe-ad4', client: 'bc', brand: 'Gottlebe', cats: ['ads'], fmt: 'h', gd: '11G1aukcgi_Byimt2ioFSiFtQwhyJ2aoO', cdn: 1, kind: 'Meta ad', year: 2026,
+  { id: 'bc-gottlebe-ad4', client: 'bc', brand: 'Gottlebe', cats: ['ads'], fmt: 'h', img: 1, gd: '11G1aukcgi_Byimt2ioFSiFtQwhyJ2aoO', cdn: 1, kind: 'Meta ad', year: 2026,
     title: 'Gottlebe — Meta ad 4', desc: 'Another angle on the faceless-channel offer: studio talking head, proof graphics and a direct call to action.', skills: ['Ad structure', 'Graphics', 'CTA'] },
   { id: 'bc-gottlebe-ad7', client: 'bc', brand: 'Gottlebe', cats: ['ads'], fmt: 'h', gd: '1_1dOyTJboJSds8B_wWldxNlhYfFjXJU3', cdn: 1, img: 1, dur: '2:00', kind: 'Meta ad', year: 2026,
     title: 'Gottlebe — webinar invite', desc: 'Polaroid story beats, Facebook UI pop-ups and a camera B-roll close carry a two-minute webinar ad.', skills: ['Story beats', 'UI pop-ups', 'CTA'] },
@@ -99,15 +99,15 @@ window.PORTFOLIO = [
   // ---------- Longevity Protokoll (via Banks Capital) ----------
   { id: 'lp-anti-aging', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube'], fmt: 'h', img: 1, gd: '1pscewvDbyoyKzVdf0EpltNBKGlF-0e06', cdn: 1, kind: 'YouTube long-form', year: 2025, star: true,
     title: 'The no. 1 anti-aging food', desc: 'A science explainer with animated diagrams and clean lower thirds that make the research easy to follow.', skills: ['Science explainer', 'Animation', 'Motion graphics'] },
-  { id: 'lp-skin', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube'], fmt: 'h', gd: '1sb03qjWEx2T6JcTXolzOGMVghDh3LLZi', cdn: 1, kind: 'YouTube long-form', year: 2026,
+  { id: 'lp-skin', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube'], fmt: 'h', img: 1, gd: '1sb03qjWEx2T6JcTXolzOGMVghDh3LLZi', cdn: 1, kind: 'YouTube long-form', year: 2026,
     title: 'Younger skin — what actually works', desc: 'Studies, product visuals and on-screen summaries for a long-form skin-health video.', skills: ['Explainer', 'Graphics', 'Pacing'] },
-  { id: 'lp-muskel', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube'], fmt: 'h', gd: '17q7-9q7tjIn3d53iOFIGvfncSIO0udL5', cdn: 1, kind: 'YouTube long-form', year: 2026,
+  { id: 'lp-muskel', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube'], fmt: 'h', img: 1, gd: '17q7-9q7tjIn3d53iOFIGvfncSIO0udL5', cdn: 1, kind: 'YouTube long-form', year: 2026,
     title: 'Muskelschwund im Alter', desc: 'Why muscle loss with age is ignored — and what helps, explained with animated charts.', skills: ['Charts', 'Animation', 'Long-form'] },
-  { id: 'lp-skin-short', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube', 'organic'], fmt: 'v', gd: '1Ie3WL1VPRUTkncYv_LJc9Ebw-FDE0pSn', cdn: 1, kind: 'YouTube Short', year: 2026,
+  { id: 'lp-skin-short', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube', 'organic'], fmt: 'v', img: 1, gd: '1Ie3WL1VPRUTkncYv_LJc9Ebw-FDE0pSn', cdn: 1, kind: 'YouTube Short', year: 2026,
     title: 'Younger skin — Short', desc: 'The long-form idea cut into a vertical Short with a fast hook and captions.', skills: ['Shorts', 'Hook', 'Captions'] },
-  { id: 'lp-gut-short', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube', 'organic'], fmt: 'v', gd: '1zgFci8gHTGz1KKOZKfKxX_J5QdUH30Xd', cdn: 1, kind: 'YouTube Short', year: 2026,
+  { id: 'lp-gut-short', client: 'lp', brand: 'Longevity Protokoll', cats: ['youtube', 'organic'], fmt: 'v', img: 1, gd: '1zgFci8gHTGz1KKOZKfKxX_J5QdUH30Xd', cdn: 1, kind: 'YouTube Short', year: 2026,
     title: 'Gut health — Short', desc: 'A vertical cut-down of the gut-health episode built to drive viewers to the full video.', skills: ['Shorts', 'Captions'] },
-  { id: 'lp-ig-reel', client: 'lp', brand: 'Longevity Protokoll', cats: ['organic'], fmt: 'v', gd: '1NHOfp-u10tnhqhHpKvemx5c8TwiWyk7V', cdn: 1, kind: 'Instagram Reel', year: 2025, star: true,
+  { id: 'lp-ig-reel', client: 'lp', brand: 'Longevity Protokoll', cats: ['organic'], fmt: 'v', img: 1, gd: '1NHOfp-u10tnhqhHpKvemx5c8TwiWyk7V', cdn: 1, kind: 'Instagram Reel', year: 2025, star: true,
     title: 'Longevity tip — Instagram Reel', desc: 'Short-form health advice with clean captions and B-roll for the brand’s Instagram.', skills: ['Captions', 'B-roll'] },
 
   // ---------- Recruit Society (via Banks Capital) ----------
@@ -123,41 +123,41 @@ window.PORTFOLIO = [
     title: 'Recruit Society — LinkedIn ad', desc: 'An in-car talking head intercut with 3D icons, highlighted keywords and B-roll inserts.', skills: ['3D icons', 'Keyword highlights', 'B-roll'] },
 
   // ---------- Ryze Digital Media (agency clients) ----------
-  { id: 'ry-michael-ad1', client: 'ry', brand: 'Ryze Media', cats: ['ads'], fmt: 'v', gd: '1dDlsfWzGLF1EOhK13H7XlbcGoLQoOsuh', cdn: 1, kind: 'Meta ad', year: 2025, star: true,
+  { id: 'ry-michael-ad1', client: 'ry', brand: 'Ryze Media', cats: ['ads'], fmt: 'v', img: 1, gd: '1dDlsfWzGLF1EOhK13H7XlbcGoLQoOsuh', cdn: 1, kind: 'Meta ad', year: 2025, star: true,
     title: 'Ryze Media — agency ad', desc: 'The agency owner on camera, with bold captions and fast inserts selling done-for-you content.', skills: ['Hook', 'Captions', 'B-roll'] },
-  { id: 'ry-michael-ad4', client: 'ry', brand: 'Ryze Media', cats: ['ads'], fmt: 's', gd: '100FH4JfZpM_46U4oXo4TYxl5iCpMyICB', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
+  { id: 'ry-michael-ad4', client: 'ry', brand: 'Ryze Media', cats: ['ads'], fmt: 's', img: 1, gd: '100FH4JfZpM_46U4oXo4TYxl5iCpMyICB', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
     title: 'Ryze Media — square ad', desc: 'A square cut for the feed with a clear offer and on-screen proof.', skills: ['Square format', 'Offer', 'Captions'] },
-  { id: 'ry-gldt-ad2', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 'v', gd: '1_-vhEVbJ6bU8vUP2qflz7wPlG_uGDgcm', cdn: 1, kind: 'Meta ad', year: 2025,
+  { id: 'ry-gldt-ad2', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 'v', img: 1, gd: '1_-vhEVbJ6bU8vUP2qflz7wPlG_uGDgcm', cdn: 1, kind: 'Meta ad', year: 2025,
     title: 'Great Lakes Dog Training — March shoot ad 2', desc: 'Training footage from the March shoot, cut to the beat with word-by-word captions.', skills: ['Rhythm', 'Word captions'] },
   { id: 'ry-dog-training-ad', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 'v', gd: '1UGnHrlfb7soIR-LwDNHFIQFkaLpx_-hb', cdn: 1, img: 1, dur: '0:19', kind: 'Meta ad', year: 2025, star: true,
     title: 'Great Lakes Dog Training — March shoot ad 1', desc: 'Word-by-word captions, animated shapes and fast B-roll on the beat.', skills: ['Word captions', 'Shapes', 'Rhythm'] },
-  { id: 'ry-gldt-ad6', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 'v', gd: '1Wh4rwPJceXmifCiLIqPAHoZgSMTcM2ZS', cdn: 1, kind: 'Meta ad', year: 2025,
+  { id: 'ry-gldt-ad6', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 'v', img: 1, gd: '1Wh4rwPJceXmifCiLIqPAHoZgSMTcM2ZS', cdn: 1, kind: 'Meta ad', year: 2025,
     title: 'Great Lakes Dog Training — March shoot ad 6', desc: 'A results-first ad: problem, transformation and a clear booking call to action.', skills: ['Before/after', 'CTA'] },
-  { id: 'ry-gldt-spouse', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 's', gd: '16jNvkgaWHCCoNaFsIpPDmcL4U9s6pnNa', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
+  { id: 'ry-gldt-spouse', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 's', img: 1, gd: '16jNvkgaWHCCoNaFsIpPDmcL4U9s6pnNa', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
     title: 'Great Lakes Dog Training — “Spouse”', desc: 'A light-hearted relationship hook that turns into a training offer, delivered in 1:1, 9:16 and 16:9.', skills: ['Humour', '3 aspect ratios'] },
-  { id: 'ry-gldt-20off', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 's', gd: '16Qi50NJ3atAPSzX8Ffa_r3GU4ayVhvsS', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
+  { id: 'ry-gldt-20off', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 's', img: 1, gd: '16Qi50NJ3atAPSzX8Ffa_r3GU4ayVhvsS', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
     title: 'Great Lakes Dog Training — 20% off', desc: 'A promo ad with a bold offer card and quick training clips.', skills: ['Offer card', 'Pacing'] },
-  { id: 'ry-gldt-grand', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 's', gd: '1IKpjH7qhxTOIwYm6rEaEbNInOl5h-uZB', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
+  { id: 'ry-gldt-grand', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 's', img: 1, gd: '1IKpjH7qhxTOIwYm6rEaEbNInOl5h-uZB', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
     title: 'Great Lakes Dog Training — grand opening sale', desc: 'A launch ad for the new facility with animated sale graphics.', skills: ['Launch promo', 'Graphics'] },
-  { id: 'ry-gldt-playoffs', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 's', gd: '1WgzRoeWn40MAEd3jKbHX2qLDhL8kTMK6', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
+  { id: 'ry-gldt-playoffs', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['ads'], fmt: 's', img: 1, gd: '1WgzRoeWn40MAEd3jKbHX2qLDhL8kTMK6', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
     title: 'Great Lakes Dog Training — Lions playoff sale', desc: 'A timely sports tie-in promo built fast around the playoffs.', skills: ['Topical hook', 'Quick turnaround'] },
-  { id: 'ry-mik-ad1', client: 'ry', brand: 'MI Kitchen Designs', cats: ['ads'], fmt: 's', gd: '1v9D_DiCiwnV0E34N5N7iL0BR6GJwE9ag', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
+  { id: 'ry-mik-ad1', client: 'ry', brand: 'MI Kitchen Designs', cats: ['ads'], fmt: 's', img: 1, gd: '1v9D_DiCiwnV0E34N5N7iL0BR6GJwE9ag', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
     title: 'MI Kitchen Designs — homeowner ad', desc: 'Kitchen reveals and clean captions aimed at homeowners planning a remodel.', skills: ['Product reveal', 'Captions'] },
-  { id: 'ry-mik-ad2', client: 'ry', brand: 'MI Kitchen Designs', cats: ['ads'], fmt: 'v', gd: '1jyNQ4Dvf8EjeXNDXOtbPa7Ej_q4GrNqq', cdn: 1, kind: 'Meta ad', year: 2025,
+  { id: 'ry-mik-ad2', client: 'ry', brand: 'MI Kitchen Designs', cats: ['ads'], fmt: 'v', img: 1, gd: '1jyNQ4Dvf8EjeXNDXOtbPa7Ej_q4GrNqq', cdn: 1, kind: 'Meta ad', year: 2025,
     title: 'MI Kitchen Designs — builder ad', desc: 'The same brand speaking to builders: trade-focused messaging over finished-project footage.', skills: ['Audience variant', 'B-roll'] },
-  { id: 'ry-mik-ad3', client: 'ry', brand: 'MI Kitchen Designs', cats: ['ads'], fmt: 's', gd: '1ZtRnzX1g0knmFLfLQZstvIDLg75zSLP9', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
+  { id: 'ry-mik-ad3', client: 'ry', brand: 'MI Kitchen Designs', cats: ['ads'], fmt: 's', img: 1, gd: '1ZtRnzX1g0knmFLfLQZstvIDLg75zSLP9', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
     title: 'MI Kitchen Designs — designer ad', desc: 'A third audience cut for interior designers, with material close-ups.', skills: ['Audience variant', 'Close-ups'] },
-  { id: 'ry-mik-video5', client: 'ry', brand: 'MI Kitchen Designs', cats: ['organic'], fmt: 'v', gd: '1mETOTwJRRS_DP6EwnS97qXqhXe5M9RAz', cdn: 1, kind: 'Organic Reel', year: 2025,
+  { id: 'ry-mik-video5', client: 'ry', brand: 'MI Kitchen Designs', cats: ['organic'], fmt: 'v', img: 1, gd: '1mETOTwJRRS_DP6EwnS97qXqhXe5M9RAz', cdn: 1, kind: 'Organic Reel', year: 2025,
     title: 'MI Kitchen Designs — showroom reel', desc: 'An organic Reel walking through finished kitchens with music-led pacing.', skills: ['Music edit', 'B-roll'] },
   { id: 'ry-titan-program', client: 'ry', brand: 'Titan Lending Group', cats: ['ads'], fmt: 's', gd: '1q31ZAUZOoZ1k856wDBtYV6ROYWV8wd6b', cdn: 1, img: 1, dur: '0:26', kind: 'Meta ad · 1:1', year: 2025, star: true,
     title: 'Titan Lending Group — new program', desc: 'A 3D shield logo animation and call-out labels explain a new loan-officer program.', skills: ['3D logo', 'Call-outs', 'Square format'] },
-  { id: 'ry-titan-ad6', client: 'ry', brand: 'Titan Lending Group', cats: ['ads'], fmt: 's', gd: '1cIHwtgjIWdm2eRewjp1WijcU3gk4XbnQ', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
+  { id: 'ry-titan-ad6', client: 'ry', brand: 'Titan Lending Group', cats: ['ads'], fmt: 's', img: 1, gd: '1cIHwtgjIWdm2eRewjp1WijcU3gk4XbnQ', cdn: 1, kind: 'Meta ad · 1:1', year: 2025,
     title: 'Titan Lending Group — recruiting ad 6', desc: 'A loan-officer recruiting ad with kinetic headlines and a direct call to action.', skills: ['Kinetic type', 'CTA'] },
   { id: 'ry-ycaps-ad1', client: 'ry', brand: 'Y-Caps', cats: ['ads'], fmt: 's', gd: '1TzixU4S9N_8yALNiClyqfnw7qU3sZTVV', cdn: 1, img: 1, dur: '0:47', kind: 'Meta ad · 1:1', year: 2025,
     title: 'Y-Caps — product launch', desc: 'Product macros, a spinning title intro and yellow word captions.', skills: ['Product B-roll', 'Captions'] },
   { id: 'ry-ycaps-ad3', client: 'ry', brand: 'Y-Caps', cats: ['ads'], fmt: 's', gd: '1v692y4QTMlusS43WwX7xxKIecMiXDCH9', cdn: 1, img: 1, dur: '0:39', kind: 'Meta ad · 1:1', year: 2025,
     title: 'Y-Caps — “They are so hard to tell”', desc: 'A red-screen hook, icon cards and hands-on product shots for a pill-bottle startup.', skills: ['Hook', 'Product shots'] },
-  { id: 'ry-gldt-pro', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['organic'], fmt: 'v', gd: '1Vqgzxzpr6qRRoQXpjDGyad4MFhwDGvDb', cdn: 1, kind: 'Organic Reel', year: 2025,
+  { id: 'ry-gldt-pro', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['organic'], fmt: 'v', img: 1, gd: '1Vqgzxzpr6qRRoQXpjDGyad4MFhwDGvDb', cdn: 1, kind: 'Organic Reel', year: 2025,
     title: 'Getting your dog professionally trained', desc: 'An educational Reel answering the big question owners ask before booking.', skills: ['Education', 'Captions'] },
   { id: 'ry-scaled-200k', client: 'ry', brand: 'Ryze Media', cats: ['youtube', 'ads'], fmt: 'h', yt: 'qtqKFVSzSjE', dur: '13:32', kind: 'YouTube long-form', year: 2025, star: true,
     title: 'How we scaled clients to $200K/month with paid ads', desc: 'Case studies and the strategy behind them — results screens, ad examples and motion graphics that make the numbers easy to follow.', skills: ['Case studies', 'Motion graphics', 'Long-form'] },
@@ -169,13 +169,13 @@ window.PORTFOLIO = [
     title: 'Titan Lending Group — “Tired of work?”', desc: 'A podcast-set recruiting ad with a bold red hook and an aerial map moment.', skills: ['Hook text', 'Map graphic'] },
   { id: 'ry-titan-coaching', client: 'ry', brand: 'Titan Lending Group', cats: ['ads'], fmt: 's', gd: '1Gi1SjwsYZyfkkA-LT0LNSHvWLVgGNAHI', cdn: 1, img: 1, dur: '0:16', kind: 'Meta ad · 1:1', year: 2024,
     title: 'Titan Lending Group — coaching ad', desc: 'Gold kinetic titles, a glowing income counter and a logo build.', skills: ['Kinetic titles', 'Counter'] },
-  { id: 'ry-gldt-podcast', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast'], fmt: 'h', gd: '15m-LOaFWTLNZYVZbRT8ahHIQo8GfQmV1', cdn: 1, kind: 'Podcast · full episode', year: 2024, star: true,
+  { id: 'ry-gldt-podcast', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast'], fmt: 'h', img: 1, gd: '15m-LOaFWTLNZYVZbRT8ahHIQo8GfQmV1', cdn: 1, kind: 'Podcast · full episode', year: 2024, star: true,
     title: 'Great Lakes Dog Training Podcast', desc: 'A full multi-camera podcast episode with the trainers — cut, mixed and graded end to end.', skills: ['Multi-cam', 'Audio mix', 'Color'] },
-  { id: 'ry-gldt-clip1', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast', 'organic'], fmt: 'v', gd: '1kECJUgjtxEmckijDosvL0P_vvcmPxhTY', cdn: 1, kind: 'Podcast clip', year: 2024,
+  { id: 'ry-gldt-clip1', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast', 'organic'], fmt: 'v', img: 1, gd: '1kECJUgjtxEmckijDosvL0P_vvcmPxhTY', cdn: 1, kind: 'Podcast clip', year: 2024,
     title: 'Great Lakes Podcast — clip 1', desc: 'A vertical clip pulled from the episode with captions and a strong opening line.', skills: ['Clip selection', 'Captions'] },
-  { id: 'ry-gldt-clip2', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast', 'organic'], fmt: 'v', gd: '1WeABTo9RzaGC7_PpNgLzMa9XFArku57z', cdn: 1, kind: 'Podcast clip', year: 2024,
+  { id: 'ry-gldt-clip2', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast', 'organic'], fmt: 'v', img: 1, gd: '1WeABTo9RzaGC7_PpNgLzMa9XFArku57z', cdn: 1, kind: 'Podcast clip', year: 2024,
     title: 'Great Lakes Podcast — clip 2', desc: 'One of eight short clips cut from a single episode to promote it on social.', skills: ['Clip selection', 'Captions'] },
-  { id: 'ry-gldt-clip3', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast', 'organic'], fmt: 'v', gd: '1uPmjh0EHX5nhYSYou1tMZ_bR-8hlrTrI', cdn: 1, kind: 'Podcast clip', year: 2024,
+  { id: 'ry-gldt-clip3', client: 'ry', brand: 'Great Lakes Dog Training', cats: ['podcast', 'organic'], fmt: 'v', img: 1, gd: '1uPmjh0EHX5nhYSYou1tMZ_bR-8hlrTrI', cdn: 1, kind: 'Podcast clip', year: 2024,
     title: 'Great Lakes Podcast — clip 3', desc: 'A vertical podcast moment reframed for the feed with punchy captions.', skills: ['Reframing', 'Captions'] },
   { id: 'ry-production-reel', client: 'ry', brand: 'Ryze Digital Media', cats: ['organic'], fmt: 'v', img: 1, dur: '0:40', kind: 'Agency Reel', year: 2024, star: true,
     title: 'High-production reel', desc: 'Product macro shots, voicemail call-outs with waveform graphics and serif kinetic captions.', skills: ['Kinetic captions', 'Graphics', 'Pacing'] },
@@ -183,7 +183,7 @@ window.PORTFOLIO = [
     title: 'Abe Faraj — 3 keys to get your keys', desc: 'Word-by-word captions, glowing number pops and quick B-roll for a mortgage loan officer.', skills: ['Word captions', 'Number pops', 'B-roll'] },
   { id: 'ry-abe-credit', client: 'ry', brand: 'Abe Faraj', cats: ['organic'], fmt: 'v', gd: '1y47u2eSysENvMhIQWo2_0hOZ8Bm2Qnol', cdn: 1, img: 1, dur: '1:25', kind: 'Organic Reel', year: 2024,
     title: 'Abe Faraj — build your credit score', desc: 'Script-font emphasis words, money B-roll and red call-outs keep a credit explainer moving.', skills: ['Emphasis type', 'B-roll'] },
-  { id: 'ry-abe-self-employed', client: 'ry', brand: 'Abe Faraj', cats: ['organic'], fmt: 'v', gd: '1YeFpfaXueH7-nZO7cZtmO3aR1msTX6he', cdn: 1, kind: 'Organic Reel', year: 2024,
+  { id: 'ry-abe-self-employed', client: 'ry', brand: 'Abe Faraj', cats: ['organic'], fmt: 'v', img: 1, gd: '1YeFpfaXueH7-nZO7cZtmO3aR1msTX6he', cdn: 1, kind: 'Organic Reel', year: 2024,
     title: 'Abe Faraj — are you self-employed?', desc: 'Mortgage advice for the self-employed with keyword captions and quick cutaways.', skills: ['Keyword captions', 'B-roll'] },
   { id: 'ry-realtor-en', client: 'ry', brand: 'Real estate', cats: ['organic'], fmt: 'v', gd: '1FMDkBqM8_MFxeCLHOMB-xuZ8I_Tfafjb', cdn: 1, img: 1, dur: '0:34', kind: 'Organic Reel', year: 2025,
     title: 'Do you really need a Realtor?', desc: 'A bold serif hook, yellow word captions and whip transitions for a real-estate reel.', skills: ['Hook', 'Word captions', 'Transitions'] },
@@ -199,7 +199,7 @@ window.PORTFOLIO = [
     title: 'CAIR Action — “Vote.”', desc: 'News footage, poll graphics and minimal typewriter type build to a single word.', skills: ['News footage', 'Typography'] },
   { id: 'ry-nouri-pentagon', client: 'ry', brand: 'Preston Nouri for Congress', cats: ['ads'], fmt: 'h', gd: '1lM6d_0dJ8chq2NZlzR_AsmfRMca__u2R', cdn: 1, img: 1, dur: '0:37', kind: 'Political ad', year: 2024,
     title: 'Preston Nouri — Pentagon spending', desc: 'Article screenshots with crest stamps and yellow keyword captions.', skills: ['Article graphics', 'Captions'] },
-  { id: 'ry-nouri-election', client: 'ry', brand: 'Preston Nouri for Congress', cats: ['ads'], fmt: 'h', gd: '1n2f-dyYTtSocRuIvC_rBC4WhuOo1kErq', cdn: 1, kind: 'Political ad', year: 2024,
+  { id: 'ry-nouri-election', client: 'ry', brand: 'Preston Nouri for Congress', cats: ['ads'], fmt: 'h', img: 1, gd: '1n2f-dyYTtSocRuIvC_rBC4WhuOo1kErq', cdn: 1, kind: 'Political ad', year: 2024,
     title: 'Preston Nouri — “Tomorrow is Election Day”', desc: 'A get-out-the-vote reminder with news B-roll and campaign branding.', skills: ['GOTV', 'News B-roll'] },
   { id: 'ry-nouri-registration', client: 'ry', brand: 'Preston Nouri for Congress', cats: ['ads'], fmt: 'v', gd: '1ZfxMIB98Va-AD6aicT1k3y6y96j75N3m', cdn: 1, img: 1, dur: '0:18', kind: 'Political ad', year: 2024,
     title: 'Preston Nouri — voter registration', desc: 'A 9:16 cut-down with news lower thirds and campaign branding.', skills: ['9:16 cut-down', 'News B-roll'] },
@@ -207,19 +207,19 @@ window.PORTFOLIO = [
     title: 'Lebanon relief fund — fundraising ad', desc: 'A documentary-style edit with archival news footage, a moody grade and glowing captions.', skills: ['Documentary', 'Color grade'] },
 
   // ---------- Fitness creator (organic Reels) ----------
-  { id: 'fc-body-life', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', gd: '1i8TyHItG_B5emyEIJXJXr1Nu1M4e-Jx4', cdn: 1, kind: 'Instagram Reel', year: 2025, star: true,
+  { id: 'fc-body-life', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', img: 1, gd: '1i8TyHItG_B5emyEIJXJXr1Nu1M4e-Jx4', cdn: 1, kind: 'Instagram Reel', year: 2025, star: true,
     title: 'Things that will transform your body and life', desc: 'A list-style fitness Reel with clean on-screen text and lifestyle B-roll.', skills: ['List format', 'Captions', 'B-roll'] },
-  { id: 'fc-walking-pad', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', gd: '1AZc7CNhuhb4Pe8oTHuK-wutTExwFJSMp', cdn: 1, kind: 'Instagram Reel', year: 2025,
+  { id: 'fc-walking-pad', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', img: 1, gd: '1AZc7CNhuhb4Pe8oTHuK-wutTExwFJSMp', cdn: 1, kind: 'Instagram Reel', year: 2025,
     title: 'Fat-loss tip: invest in a walking pad', desc: 'One tip, one hook, quick cuts and a clean grade.', skills: ['Hook', 'Pacing'] },
-  { id: 'fc-protein-breakfast', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', gd: '1mxj9JzUNQ3JvNhFH0a6zoiOHUVCMbyvn', cdn: 1, kind: 'Instagram Reel', year: 2025,
+  { id: 'fc-protein-breakfast', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', img: 1, gd: '1mxj9JzUNQ3JvNhFH0a6zoiOHUVCMbyvn', cdn: 1, kind: 'Instagram Reel', year: 2025,
     title: 'High-protein breakfast', desc: 'A talk-to-camera recipe Reel with ingredient pop-ups and kitchen B-roll.', skills: ['Recipe', 'Pop-ups'] },
-  { id: 'fc-locked-in', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', gd: '1d6GGUXkVx1D3JCfgGTkIzEu4Rnkcqbt9', cdn: 1, kind: 'Instagram Reel', year: 2025,
+  { id: 'fc-locked-in', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', img: 1, gd: '1d6GGUXkVx1D3JCfgGTkIzEu4Rnkcqbt9', cdn: 1, kind: 'Instagram Reel', year: 2025,
     title: 'Locked in on holidays', desc: 'A holiday workout montage cut tight to the music.', skills: ['Montage', 'Music edit'] },
-  { id: 'fc-reverse-dieting', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', gd: '1yBXUszZxix6ptTAEJTgnAn0WO35Ecab5', cdn: 1, kind: 'Instagram Reel', year: 2025,
+  { id: 'fc-reverse-dieting', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', img: 1, gd: '1yBXUszZxix6ptTAEJTgnAn0WO35Ecab5', cdn: 1, kind: 'Instagram Reel', year: 2025,
     title: 'Reverse dieting, explained', desc: 'An educational talking-head Reel with keyword captions.', skills: ['Education', 'Captions'] },
-  { id: 'fc-butter', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', gd: '1Q9zaqSjzADsv06XmENPCaTlZIwuIrNqT', cdn: 1, kind: 'Instagram Reel', year: 2025,
+  { id: 'fc-butter', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', img: 1, gd: '1Q9zaqSjzADsv06XmENPCaTlZIwuIrNqT', cdn: 1, kind: 'Instagram Reel', year: 2025,
     title: 'The butter prop', desc: 'A playful prop-led hook that turns a nutrition tip into a scroll-stopper.', skills: ['Prop hook', 'Comedic timing'] },
-  { id: 'fc-mood', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', gd: '18yN2xLa7r86KeGcevik-eRv-E__65rSR', cdn: 1, kind: 'Instagram Reel', year: 2025,
+  { id: 'fc-mood', client: 'fc', brand: 'Fitness creator', cats: ['organic'], fmt: 'v', img: 1, gd: '18yN2xLa7r86KeGcevik-eRv-E__65rSR', cdn: 1, kind: 'Instagram Reel', year: 2025,
     title: 'Mood', desc: 'A lifestyle mood Reel built on music, movement and a soft grade.', skills: ['Music edit', 'Color'] }
 ];
 
@@ -283,7 +283,9 @@ window.PF = {
       if (e) e.preventDefault();
       clear();
       const file = self.file(v); let el;
-      if (file) { el = document.createElement('video'); el.controls = true; el.playsInline = true; el.autoplay = true; el.preload = 'auto'; el.poster = self.poster(v); el.src = file; }
+      if (file) { el = document.createElement('video'); el.controls = true; el.playsInline = true; el.autoplay = true; el.preload = 'auto'; el.poster = self.poster(v); el.src = file;
+        el.style.background = '#1b1917 url("' + self.poster(v) + '") center/cover';      // thumbnail instead of black while it loads
+        el.addEventListener('playing', () => { el.style.background = ''; }, { once: true }); }
       else {
         el = document.createElement('iframe'); el.src = self.embed(v, true); el.title = v.title; el.allowFullscreen = true;
         el.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; el.referrerPolicy = 'strict-origin-when-cross-origin';
@@ -299,6 +301,12 @@ window.PF = {
   /* newest first, starred first within a year */
   byNewest(a, b) { return (b.year - a.year) || ((b.star ? 1 : 0) - (a.star ? 1 : 0)); }
 };
+/* THE STANDARD for every video on the site (all pages load this file): a playing or fullscreen video always shows its
+   whole picture. Page styles may crop thumbnails and hover previews (cover), never the player itself. */
+document.head.appendChild(Object.assign(document.createElement('style'), { textContent:
+  '.pf-layer.pf-player{object-fit:contain!important}' +
+  'video:fullscreen{object-fit:contain!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;background:#000!important}' +
+  'video:-webkit-full-screen{object-fit:contain!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;background:#000!important}' }));
 /* only one video plays at a time: pause other files, unload other embedded players */
 document.addEventListener('pf:play', e => {
   document.querySelectorAll('.playing').forEach(b => {

@@ -53,7 +53,14 @@ The Shofs use "1M Seeds" from Drive; Ryze uses the "How we scaled clients to $20
 `_build\build-showreel.ps1` renders it; the edit itself (timings, clips, titles) is in `_build\reel\Reel.cs`.
 Every move sits on the beat grid of "Funk" (Aurec, 108 BPM). Preview frames: `.\build-showreel.ps1 -Stills "5,20,40"`.
 It warns when any title or card would leave the screen before it has finished animating in.
+Order: intro, scrolling strip of mixed formats, clients one by one, five chapters, staggered wall, end card.
+In-points: start on the person or the setup, then let the animation arrive. Never open a clip on a full-screen graphic.
+The edit reads some clips from `_build\web-clips`, so keep that folder. After a new render, raise the `?v=` on the showreel files in `cc-home.html`.
 
 ## Before publishing
 - Share the Drive folder as "Anyone with the link" (see above).
 - Check the licence of the music track (Aurec – Funk).
+
+## Video standard
+Every video plays muted on hover and plays in its card on click. Playing and fullscreen videos always show the whole picture
+(`object-fit: contain`): that rule lives in one place, in `assets/portfolio.js`, so new pages and videos follow it automatically.
