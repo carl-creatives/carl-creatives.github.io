@@ -78,5 +78,5 @@ footer{padding:30px 0;color:var(--muted);font-size:11px}.footer-inner{display:fl
 
 @media(max-width:1100px){.c-hero-grid{grid-template-columns:1fr;gap:40px}.c-reel{justify-self:start}}
 .cta-actions{display:flex;flex-direction:column;gap:10px}.cta .btn-li{background:#FFF9EF;color:#292522;border:1px solid #292522}.footer-links{display:flex;gap:16px}.footer-links a:hover{color:var(--accent)}
-.cta-side{display:flex;flex-direction:column;align-items:flex-end;gap:26px;flex:none}.cta-logo{display:block;width:clamp(96px,10vw,132px);height:auto}
-@media(max-width:760px){.cta-side{align-items:flex-start;gap:8px;margin-top:22px}.cta-logo{width:68px}}
+.cta-panel,.cta{position:relative;overflow:hidden}.cta-panel>:not(.cta-logo),.cta>:not(.cta-logo){position:relative;z-index:1}.cta-logo{position:absolute;right:-22px;bottom:-34px;width:clamp(220px,22vw,280px);height:auto;opacity:.26;transform:rotate(-10deg);pointer-events:none}
+@media(max-width:760px){.cta-logo{width:128px;right:-14px;bottom:-18px}}

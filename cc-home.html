@@ -127,8 +127,8 @@ html,body{overflow-x:clip}
 .cat-inner a:hover{border-color:var(--text);color:var(--text)}.cat-inner a.active{background:var(--text);color:var(--bg)}
 .cat-inner a b{font:500 9px "DM Mono",monospace;color:var(--accent);margin-left:5px;vertical-align:1px}.cat-inner a.active b{color:#F7B48B}
 section[id]{scroll-margin-top:118px}
-.cta-side{display:flex;flex-direction:column;align-items:flex-end;gap:26px;flex:none}.cta-logo{display:block;width:clamp(96px,10vw,132px);height:auto}
-@media(max-width:760px){.cta-side{align-items:flex-start;gap:8px;margin-top:22px}.cta-logo{width:68px}}
+.cta-panel,.cta{position:relative;overflow:hidden}.cta-panel>:not(.cta-logo),.cta>:not(.cta-logo){position:relative;z-index:1}.cta-logo{position:absolute;right:-22px;bottom:-34px;width:clamp(220px,22vw,280px);height:auto;opacity:.26;transform:rotate(-10deg);pointer-events:none}
+@media(max-width:760px){.cta-logo{width:128px;right:-14px;bottom:-18px}}
 </style>
 <link rel="stylesheet" href="assets/gallery.css?v=20261223f">
 </head>
@@ -238,9 +238,9 @@ section[id]{scroll-margin-top:118px}
 </div>
 </div></div></section>
 
-<section id="contact" style="border-bottom:0"><div class="wrap"><div class="cta-panel reveal">
+<section id="contact" style="border-bottom:0"><div class="wrap"><div class="cta-panel reveal"><img class="cta-logo" src="assets/brand/mark-light.svg" alt="" width="72" height="77">
 <div><div class="eyebrow">Have a project in mind?</div><h2>Let's make something worth watching.</h2><p>Need a consistent editing partner for your channel, brand, or next campaign? Let's talk about what you're building.</p></div>
-<div class="cta-side"><img class="cta-logo" src="assets/brand/mark-light.svg" alt="" width="72" height="77"><a class="btn" href="mailto:cjbelardo.creatives@gmail.com?subject=Video%20Editing%20Inquiry">EMAIL ME ↗</a></div>
+<a class="btn" href="mailto:cjbelardo.creatives@gmail.com?subject=Video%20Editing%20Inquiry">EMAIL ME ↗</a>
 </div></div></section>
 </main>
 <footer><div class="wrap footer-inner">
