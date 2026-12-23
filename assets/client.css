@@ -80,3 +80,6 @@ footer{padding:30px 0;color:var(--muted);font-size:11px}.footer-inner{display:fl
 .cta-actions{display:flex;flex-direction:column;gap:10px}.cta .btn-li{background:#FFF9EF;color:#292522;border:1px solid #292522}.footer-links{display:flex;gap:16px}.footer-links a:hover{color:var(--accent)}
 .cta-panel,.cta{position:relative;overflow:hidden}.cta-panel>:not(.cta-logo),.cta>:not(.cta-logo){position:relative;z-index:1}.cta-logo{position:absolute;right:-22px;bottom:-34px;width:clamp(220px,22vw,280px);height:auto;opacity:.26;transform:rotate(-10deg);pointer-events:none}
 @media(max-width:760px){.cta-logo{width:128px;right:-14px;bottom:-18px}}
+/* phones and tablets: the header video may never push the page wider than the screen */
+@media(max-width:1100px){.c-hero-grid{grid-template-columns:minmax(0,1fr)}.c-reel{max-width:100%;box-sizing:border-box}}
+@media(max-width:480px){.c-meta{flex-wrap:nowrap}.c-meta div{padding:0 11px;min-width:0}.c-meta div:last-child{padding-right:0}.c-meta strong{font-size:18px}.c-meta span{display:block;line-height:1.4;margin-top:4px;font-size:10px}}
