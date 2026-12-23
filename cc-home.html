@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Carl Belardo — freelance video editor for creators and brands. YouTube, Reels, ads, motion graphics and storytelling.">
+<meta name="theme-color" content="#F5F0E6">
+<title>Carl Creatives — Video Editor</title>
+<link rel="icon" href="assets/brand/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-48.png?v=2" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Carl Creatives">
+<meta property="og:title" content="Carl Creatives — Video Editor">
+<meta property="og:description" content="Carl Belardo — freelance video editor for creators and brands. YouTube, Reels, ads, motion graphics and storytelling.">
+<meta property="og:url" content="https://carl-creatives.github.io/cc-home">
+<meta property="og:image" content="https://carl-creatives.github.io/assets/brand/link-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Carl Creatives - Ideas in. Impact out. Freelance video editor.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#11100f;--panel:#1b1917;--panel2:#24211e;--text:#f5f0e9;--muted:#aaa198;--line:rgba(245,240,233,.13);--accent:#ff7a24;--accent2:#ff9b50;--ink:#21130b;--max:1160px;--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+.mono,.eyebrow,.nav-cta,.tag,.number,.stat-label{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em}
+.eyebrow{color:var(--accent);font-size:11px;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:23px;height:1px;background:var(--accent)}
+header{position:sticky;top:0;z-index:10;background:rgba(17,16,15,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 17px Manrope,sans-serif;letter-spacing:-.06em}.brand span{color:var(--accent)}
+.nav-links{display:flex;gap:30px;align-items:center;color:#c9c0b7;font-size:13px}.nav-links a:hover,.footer-links a:hover{color:var(--accent)}
+.nav-cta{border:1px solid var(--accent);color:var(--accent);padding:10px 15px;font-size:10px}.nav-cta:hover{background:var(--accent);color:var(--ink)}
+.menu-btn{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 11px}
+.hero{padding:105px 0 72px;position:relative;overflow:hidden}.hero:after{content:"CC";position:absolute;right:-2%;top:18px;font:800 clamp(250px,39vw,540px)/.8 Manrope,sans-serif;letter-spacing:-.13em;color:rgba(255,122,36,.045);pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:900px}.hero h1{font:800 clamp(54px,8.2vw,104px)/.98 Manrope,sans-serif;letter-spacing:-.085em;margin:25px 0 20px;max-width:850px}.hero h1 em{color:var(--accent);font-style:normal}
+.hero-copy{color:#c0b7ae;max-width:490px;font-size:16px;line-height:1.75;margin:0}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 19px;font-size:11px;font-weight:700;letter-spacing:.04em;transition:.2s}.btn:hover{transform:translateY(-3px)}.btn-primary{background:var(--accent);color:var(--ink)}.btn-secondary{border:1px solid var(--line)}
+.hero-meta{display:flex;gap:0;margin-top:68px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}.meta-item{padding:0 34px;border-right:1px solid var(--line)}.meta-item:first-child{padding-left:0}.meta-item:last-child{border:0}.meta-item strong{display:block;font:800 27px Manrope,sans-serif;letter-spacing:-.06em;color:var(--accent)}.meta-item span{font-size:11px;color:var(--muted)}
+section{padding:92px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:38px}.section-head h2,.about-text h2{font:800 clamp(36px,5vw,59px)/1.04 Manrope,sans-serif;letter-spacing:-.075em;margin:15px 0 0}.section-intro{max-width:410px;color:var(--muted);font-size:14px;margin:0 0 4px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--panel)}.stat{padding:25px 24px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;font:800 clamp(27px,3vw,38px) Manrope,sans-serif;letter-spacing:-.07em;color:var(--accent)}.stat-label{font-size:9px;color:var(--muted);display:block;margin-top:4px}.stat small{display:block;color:#c2b8af;font-size:11px;margin-top:10px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{border:1px solid var(--line);background:var(--panel);padding:27px;border-radius:var(--radius);position:relative;overflow:hidden;min-height:245px}.project:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;right:-65px;top:-65px;background:radial-gradient(circle,rgba(255,122,36,.19),transparent 70%);pointer-events:none}
+.project-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.project-type{font:10px "DM Mono",monospace;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}.project-icon{width:38px;height:38px;border:1px solid var(--line);display:grid;place-items:center;border-radius:50%;color:var(--accent)}
+.project h3{font:700 24px Manrope,sans-serif;letter-spacing:-.05em;margin:25px 0 8px}.project p{color:var(--muted);font-size:13px;max-width:490px;margin:0}.project-result{display:inline-block;margin-top:18px;padding-top:13px;border-top:1px solid var(--line);font-size:12px;color:#f2e5d9}.project-result b{color:var(--accent);font-weight:700}
+.work-link{display:inline-flex;margin-top:25px;color:var(--accent);font-size:12px;font-weight:700;gap:8px}.note{font-size:11px;color:var(--muted);margin-top:15px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.service{padding:25px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:205px}.service svg{width:25px;height:25px;color:var(--accent);stroke:currentColor;fill:none;stroke-width:1.6}.service h3{font:700 19px Manrope,sans-serif;margin:24px 0 8px;letter-spacing:-.04em}.service p{font-size:12px;color:var(--muted);margin:0;max-width:280px}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.about-mark{min-height:350px;background:linear-gradient(145deg,#ff9b50,#f36a1b);color:var(--ink);padding:28px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;border-radius:var(--radius)}.about-mark:after{content:"C";position:absolute;right:-28px;bottom:-120px;font:800 420px/.9 Manrope,sans-serif;letter-spacing:-.14em;opacity:.12}.about-mark .mono{font-size:10px}.about-mark strong{font:800 45px/.98 Manrope,sans-serif;letter-spacing:-.08em;max-width:250px;position:relative;z-index:1}.about-text p{color:#c1b8af;font-size:14px;line-height:1.9}.skill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.tag{font-size:9px;border:1px solid var(--line);padding:8px 10px;color:#e2d8cf}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.tool{display:flex;align-items:center;gap:8px;border:1px solid var(--line);padding:9px 12px;color:#cfc5bb;font-size:11px}.tool svg{width:16px;height:16px;color:var(--accent)}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:1px solid var(--accent);padding:18px 14px 0 0}.step .number{font-size:10px;color:var(--accent);display:block;margin-bottom:28px}.step h3{font:700 18px Manrope,sans-serif;margin:0 0 7px}.step p{font-size:12px;color:var(--muted);margin:0}
+.cta-panel{background:var(--accent);color:var(--ink);padding:clamp(30px,6vw,65px);display:flex;align-items:end;justify-content:space-between;gap:30px;border-radius:var(--radius)}.cta-panel .eyebrow{color:#54290f}.cta-panel .eyebrow:before{background:#54290f}.cta-panel h2{font:800 clamp(40px,6vw,72px)/1 Manrope,sans-serif;letter-spacing:-.08em;max-width:650px;margin:15px 0}.cta-panel p{max-width:420px;color:#542f1b;font-size:13px}.cta-panel .btn{background:#21130b;color:white;white-space:nowrap}
+footer{padding:32px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;color:var(--muted);font-size:11px}.footer-links{display:flex;gap:20px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.nav{height:68px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#171513;padding:20px 24px 25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{padding:78px 0 60px}.hero-meta{margin-top:48px;gap:18px}.meta-item{padding:0 18px}.section-head{display:block}.section-intro{margin-top:18px}.stats-grid{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.projects{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr;gap:32px}.about-mark{min-height:260px}.process{grid-template-columns:1fr 1fr;row-gap:30px}.cta-panel{display:block}.cta-panel .btn{margin-top:12px}.footer-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:430px){.wrap{width:calc(100% - 36px)}.hero h1{font-size:51px}.hero-copy{font-size:14px}.meta-item{padding:0 12px}.meta-item strong{font-size:22px}.meta-item span{font-size:9px}.services{grid-template-columns:1fr}.service{min-height:160px}.process{grid-template-columns:1fr}.step .number{margin-bottom:14px}.footer-links{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important}}
+
+/* CREATIVE EDITORIAL ART DIRECTION */
+:root{--bg:#F5F0E6;--panel:#FFF9EF;--panel2:#E9DFD0;--text:#24211E;--muted:#746B61;--line:rgba(36,33,30,.18);--accent:#E9652B;--accent2:#F28A4B;--ink:#241A15;--max:1200px;--radius:8px}
+body{background:var(--bg);color:var(--text);background-image:radial-gradient(rgba(65,48,34,.10) .65px,transparent .65px);background-size:8px 8px}
+header{background:rgba(245,240,230,.9);border-bottom:1px solid var(--line)}
+.brand{font-size:19px;letter-spacing:-.08em}.brand span{color:var(--accent)}
+.nav-links{color:#51483F}.nav-cta{border:1px solid var(--text);color:var(--text)}.nav-cta:hover{background:var(--text);color:var(--bg)}
+.hero{padding:86px 0 68px;background:linear-gradient(120deg,rgba(255,255,255,.36),transparent 55%);overflow:hidden}
+.hero:after{content:"►";font-size:clamp(220px,34vw,460px);line-height:1;right:-3%;top:12%;color:rgba(233,101,43,.07);font-family:serif}
+.hero-layout{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:28px;position:relative;z-index:1}
+.hero-inner{max-width:650px}.hero h1{font-size:clamp(64px,8.5vw,112px);line-height:.86;letter-spacing:-.095em;margin:24px 0 25px}.hero h1 em{color:var(--accent)}
+.eyebrow{color:var(--accent)}.hero-copy{color:#5E554D;font-size:17px;font-weight:500}.btn{border-radius:3px}.btn-primary{background:var(--accent);color:#fff}.btn-secondary{border:1px solid var(--text);color:var(--text)}
+.hero-meta{border-color:var(--line);margin-top:55px}.meta-item{border-color:var(--line)}.meta-item strong{color:var(--accent)}.meta-item span{color:var(--muted)}
+.hero-art{height:440px;position:relative;display:grid;place-items:center}.art-frame{width:min(410px,90%);height:330px;background:#292522;color:#F8F1E6;padding:14px;box-shadow:16px 18px 0 #E9B99A;transform:rotate(3deg);position:relative;z-index:2}.frame-top,.frame-bottom{display:flex;justify-content:space-between;font:9px 'DM Mono',monospace;letter-spacing:.12em}.frame-top span:nth-child(2){color:#F17A43}.frame-window{height:245px;margin:12px 0 10px;background:linear-gradient(145deg,#F0A16B 0%,#E96B42 48%,#3D5960 49%,#243C43 100%);position:relative;overflow:hidden}.sun-disc{position:absolute;width:115px;height:115px;border-radius:50%;background:#F7D69B;top:28px;right:45px}.frame-horizon{position:absolute;bottom:0;height:45%;width:100%;background:linear-gradient(160deg,transparent 0 30%,#253D3E 31% 48%,#172C32 49%);clip-path:polygon(0 42%,23% 8%,48% 48%,72% 0,100% 35%,100% 100%,0 100%)}.frame-play{position:absolute;top:46%;left:48%;width:45px;height:45px;border:1px solid rgba(255,255,255,.8);border-radius:50%;display:grid;place-items:center;padding-left:3px;color:white}.frame-caption{position:absolute;bottom:13px;left:15px;font:800 30px/.85 Manrope,sans-serif;letter-spacing:-.08em;color:#fff}.timeline{height:7px;display:flex;gap:4px}.timeline i{display:block;height:100%;background:#F17A43;flex:1}.timeline i:nth-child(2n){background:#E7C6A6}.timeline b{display:block;width:22%;background:#6B8790}.art-sticker{position:absolute;z-index:3;top:12px;left:-5px;background:#E9652B;color:#fff;border-radius:50%;width:112px;height:112px;display:grid;place-content:center;text-align:center;font:800 16px/.95 Manrope;letter-spacing:-.05em;transform:rotate(-12deg);box-shadow:4px 5px 0 #2C2520}.art-sticker span{font-size:23px}.art-orbit{position:absolute;right:-3px;bottom:25px;border:1px solid #292522;border-radius:50%;width:120px;height:120px;display:grid;place-content:center;text-align:center;font:10px 'DM Mono';line-height:1.5;transform:rotate(12deg);background:#F5F0E6;z-index:3}.art-spark{position:absolute;top:80px;right:7%;font-size:48px;color:#E9652B;transform:rotate(18deg)}
+section{border-color:var(--line)}.section-head h2,.about-text h2{color:var(--text)}.section-intro{color:var(--muted)}
+.stats-grid{background:#292522;border:0;box-shadow:8px 8px 0 #E7B89B}.stat{border-color:rgba(255,255,255,.2)}.stat strong{color:#FF9460}.stat-label{color:#E6B99E}.stat small{color:#F2E9DF}
+.projects{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.project{background:#FFF9EF;border:1px solid rgba(36,33,30,.22);border-radius:4px;box-shadow:4px 5px 0 rgba(36,33,30,.12);transition:transform .25s,box-shadow .25s}.project:nth-child(2n){transform:translateY(18px)}.project:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:8px 10px 0 rgba(233,101,43,.22)}.project:nth-child(2n):hover{transform:translateY(10px) rotate(.5deg)}.project:after{background:radial-gradient(circle,rgba(233,101,43,.16),transparent 70%)}.project-type{color:var(--accent)}.project-icon{border-color:var(--line);color:var(--accent);border-radius:8px}.project h3{font-size:27px}.project p{color:#6F655C}.project-result{border-color:var(--line);color:#453B33}.project-result b{color:var(--accent)}.work-link{color:var(--accent)}
+.services{border-color:var(--line)}.service{border-color:var(--line);background:rgba(255,249,239,.55);transition:background .2s,transform .2s}.service:nth-child(3n+2){background:#EFE4D6}.service:hover{background:#F8D9C5;transform:translateY(-4px)}.service h3{color:var(--text)}.service p{color:#6F655C}
+.about-mark{background:linear-gradient(145deg,#F28A4B,#E9652B);border-radius:4px;box-shadow:9px 9px 0 #292522}.about-text p{color:#62584F}.tag{border-color:var(--line);color:#51483F}.tool{border-color:var(--line);color:#51483F;background:rgba(255,249,239,.6)}.tool svg{color:var(--accent)}
+.step{border-color:var(--accent)}.step h3{color:var(--text)}.step p{color:var(--muted)}
+.cta-actions{display:flex;flex-direction:column;gap:10px;align-items:stretch}.cta-panel .btn-li{background:#FFF9EF;color:#292522;border:1px solid #292522}.btn-li svg{flex:none}
+.inline-link{color:var(--text);border-bottom:1px solid var(--accent);font-weight:600}.inline-link:hover{color:var(--accent)}
+.origin-links{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 18px}.origin{display:block;border:1px solid rgba(36,33,30,.22);background:#FFF9EF;padding:16px 18px;border-radius:4px;box-shadow:4px 5px 0 rgba(36,33,30,.12);transition:.2s}.origin:hover{transform:translateY(-3px);box-shadow:7px 8px 0 rgba(233,101,43,.25)}.origin small{display:block;font:500 9px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}.origin strong{display:block;font:800 20px Manrope,sans-serif;letter-spacing:-.05em;margin-top:5px;color:var(--text)}.origin span{font-size:12px;color:var(--muted)}
+@media(max-width:560px){.origin-links{grid-template-columns:1fr}}
+.about-side{display:flex;flex-direction:column;gap:22px}
+.channel-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.channel-card{position:relative;overflow:hidden;display:block;background:#FFF9EF;border:1px solid rgba(36,33,30,.22);border-radius:4px;box-shadow:5px 6px 0 rgba(36,33,30,.12);padding:16px 18px 20px;min-height:128px;transition:transform .2s,box-shadow .2s}
+.channel-card:hover{transform:translateY(-3px);box-shadow:8px 9px 0 rgba(233,101,43,.25)}
+.channel-card small{display:block;font:500 9px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);position:relative;z-index:1}
+.channel-card strong{display:block;font:800 20px Manrope,sans-serif;letter-spacing:-.05em;margin-top:6px;color:var(--text);position:relative;z-index:1}
+.channel-card span{display:block;font-size:12px;color:var(--muted);margin-top:4px;max-width:68%;position:relative;z-index:1}
+.cc-mark{position:absolute;right:-12px;bottom:-16px;width:104px;height:104px;background:#C4541F;opacity:.3;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;transform:rotate(-8deg);transition:opacity .2s,transform .2s;pointer-events:none}
+.channel-card:hover .cc-mark{opacity:.42;transform:rotate(-4deg) scale(1.05)}
+.cc-visage{--m:url(assets/img/visage-mark.png)}.cc-heavenly{--m:url(assets/img/heavenly-mark.png);width:124px;right:-18px}
+@media(max-width:420px){.channel-cards{grid-template-columns:1fr}}
+.cta-panel{background:#E9652B;color:white;border-radius:4px;box-shadow:10px 10px 0 #292522}.cta-panel .eyebrow{color:#3E2117}.cta-panel .eyebrow:before{background:#3E2117}.cta-panel p{color:#4B281B}.cta-panel .btn{background:#292522;color:#fff}
+footer{color:var(--muted)}.footer-links a:hover,.nav-links a:hover{color:var(--accent)}
+.menu-btn{color:var(--text);border-color:var(--line)}
+@media(max-width:760px){.hero-layout{grid-template-columns:1fr}.hero-art{height:340px;margin-top:15px}.art-frame{height:285px;width:min(370px,84%)}.frame-window{height:200px}.art-sticker{left:4%;top:0;width:90px;height:90px;font-size:13px}.art-orbit{right:3%;bottom:0;width:95px;height:95px;font-size:9px}.project:nth-child(2n){transform:none}.project:nth-child(2n):hover{transform:translateY(-5px)}.nav-links{background:#F5F0E6}}
+@media(max-width:430px){.hero h1{font-size:61px}.hero-art{height:300px}.art-frame{height:260px}.frame-window{height:175px}.frame-caption{font-size:25px}.meta-item{padding:0 10px}.meta-item strong{font-size:20px}}
+
+/* SHOWREEL + LINKED PROJECT CARDS */
+.frame-window .reel-peek{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+a.frame-play{z-index:2;background:rgba(41,37,34,.35);backdrop-filter:blur(2px);transition:transform .2s,background .2s}a.frame-play:hover{transform:scale(1.12);background:#E9652B;border-color:#E9652B}
+.frame-caption{z-index:2;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.reel{display:grid;grid-template-columns:1fr;gap:22px}
+.reel-frame{background:#292522;padding:14px;border-radius:4px;box-shadow:14px 14px 0 #E9B99A;position:relative}
+.reel-frame .frame-top{color:#F8F1E6;margin-bottom:12px}
+.reel-frame video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-radius:2px}
+.reel-clients{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.reel-clients .tag{background:rgba(255,249,239,.7)}
+.reel-clients .tag b{color:var(--accent);font-weight:500}
+.reel-sticker{position:absolute;right:-18px;top:-26px;background:#E9652B;color:#fff;border-radius:50%;width:96px;height:96px;display:grid;place-content:center;text-align:center;font:800 14px/.95 Manrope,sans-serif;letter-spacing:-.04em;transform:rotate(12deg);box-shadow:4px 5px 0 #2C2520;z-index:3}
+a.project{display:block;color:inherit}
+.project-thumbs{display:flex;gap:6px;margin:20px 0 4px;height:92px}
+.project-thumbs img{height:100%;width:auto;border-radius:3px;border:1px solid rgba(36,33,30,.15);object-fit:cover;filter:saturate(.95)}
+.project-thumbs img.h{aspect-ratio:16/9}.project-thumbs img.v{aspect-ratio:9/16}
+.project-open{display:inline-flex;gap:8px;margin-top:16px;font:500 10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--text);border-bottom:1px solid var(--accent);padding-bottom:3px}
+a.project:hover .project-open{color:var(--accent)}
+.project-year{font-style:normal;color:var(--muted);margin-left:6px;white-space:nowrap}.project-year:before{content:"· "}display:inline-block;margin-top:16px;font:10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.project-thumbs{overflow:hidden}
+@media(max-width:760px){.projects{grid-template-columns:1fr}.reel-sticker{right:-6px;top:-30px;width:78px;height:78px;font-size:12px}.project-thumbs{height:74px}}
+.project-thumbs img.s{aspect-ratio:1/1}
+html,body{overflow-x:clip}
+
+/* CATEGORY MENU (header) + FILTERABLE GALLERY + LIGHTBOX */
+.cat-bar{border-top:1px solid var(--line);background:rgba(255,249,239,.55)}
+.cat-inner{display:flex;align-items:center;gap:6px;height:46px;overflow-x:auto;scrollbar-width:none}.cat-inner::-webkit-scrollbar{display:none}
+.cat-label{font:500 10px "DM Mono",monospace;letter-spacing:.12em;color:var(--accent);margin-right:10px;white-space:nowrap}
+.cat-inner a{font:600 12px "DM Sans",sans-serif;white-space:nowrap;padding:6px 12px;border-radius:30px;border:1px solid transparent;color:#51483F;transition:.2s}
+.cat-inner a:hover{border-color:var(--text);color:var(--text)}.cat-inner a.active{background:var(--text);color:var(--bg)}
+.cat-inner a b{font:500 9px "DM Mono",monospace;color:var(--accent);margin-left:5px;vertical-align:1px}.cat-inner a.active b{color:#F7B48B}
+section[id]{scroll-margin-top:118px}
+.cat-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.cat-tab{font:500 11px "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,249,239,.7);border:1px solid rgba(36,33,30,.25);color:var(--text);padding:11px 15px;border-radius:3px;cursor:pointer;transition:.2s}
+.cat-tab b{color:var(--accent);font-weight:500;margin-left:6px}.cat-tab:hover{transform:translateY(-2px);box-shadow:3px 4px 0 rgba(36,33,30,.15)}
+.cat-tab.active{background:#292522;color:#F8F1E6;border-color:#292522;box-shadow:5px 5px 0 #E9B99A}.cat-tab.active b{color:#F7A06C}
+.g-group{margin-bottom:34px}.g-head{display:flex;align-items:center;gap:12px;font:500 10px "DM Mono",monospace;letter-spacing:.12em;color:var(--muted);margin-bottom:14px}.g-head:after{content:"";flex:1;height:1px;background:var(--line)}
+.g-grid{display:grid;gap:22px 18px;align-items:start}.g-tall{grid-template-columns:repeat(5,minmax(0,1fr))}.g-wide{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-card{all:unset;box-sizing:border-box;cursor:pointer;display:block;background:#FFF9EF;border:1px solid rgba(36,33,30,.22);border-radius:4px;padding:9px;box-shadow:4px 5px 0 rgba(36,33,30,.12);transition:transform .25s,box-shadow .25s;animation:gIn .45s ease both}
+.g-card:hover,.g-card:focus-visible{transform:translateY(-4px) rotate(-.4deg);box-shadow:8px 10px 0 rgba(233,101,43,.25)}.g-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.g-card.star{background:#292522;color:#F8F1E6;box-shadow:7px 8px 0 #E9B99A}
+.g-media{position:relative;display:block;overflow:hidden;border-radius:2px;background:#1b1917}
+.g-card.v .g-media{aspect-ratio:9/16}.g-card.s .g-media{aspect-ratio:1/1}.g-card.h .g-media{aspect-ratio:16/9}
+.g-media img,.g-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.g-media video{opacity:0;transition:opacity .3s}.g-card.previewing .g-media video{opacity:1}
+.g-play{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(233,101,43,.92);color:#fff;display:grid;place-items:center;font-size:15px;padding-left:3px;box-sizing:border-box;transition:transform .2s,opacity .2s;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.g-card:hover .g-play{transform:scale(1.12)}.g-card.previewing .g-play{opacity:0}
+.g-dur{position:absolute;right:8px;bottom:8px;font:500 9px "DM Mono",monospace;letter-spacing:.08em;background:rgba(20,18,16,.75);color:#fff;padding:4px 6px;border-radius:2px}
+.g-meta{display:block;padding:11px 3px 3px}.g-chip{display:block;font:500 9px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g-meta strong{display:block;font:700 15px/1.2 Manrope,sans-serif;letter-spacing:-.03em}.g-wide .g-meta strong{font-size:17px}
+.g-client{display:block;font-size:11px;color:var(--muted);margin-top:5px}.g-card.star .g-client{color:#CFC5BB}
+.g-media.noimg{background:repeating-linear-gradient(135deg,#2c2724 0 14px,#332d29 14px 28px)}.g-media.noimg:before{content:attr(data-brand);position:absolute;left:12px;right:12px;bottom:34px;font:800 20px/1.05 Manrope,sans-serif;letter-spacing:-.05em;color:#F8F1E6}
+.g-year{position:absolute;left:8px;top:8px;font:500 9px "DM Mono",monospace;letter-spacing:.08em;background:rgba(245,240,230,.92);color:#24211E;padding:4px 6px;border-radius:2px}
+.g-mosaic,.g-lane,.g-stack{display:flex;flex-direction:column;gap:18px;min-width:0}
+.g-page,.g-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.g-page.one{grid-template-columns:minmax(0,1fr)}
+.g-lane>*,.g-stack>*{flex:1 1 auto}.g-mosaic .g-card{display:flex;flex-direction:column}.g-mosaic .g-media{flex:1 0 auto}.g-mosaic .g-meta{flex:none}
+.g-stat{display:block;font:500 11px "DM Mono",monospace;letter-spacing:.02em;color:var(--accent);margin-top:6px}
+.g-off{display:none!important}
+.g-cta{display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:linear-gradient(145deg,#F28A4B,#E9652B);color:#292522;border-radius:4px;box-shadow:7px 8px 0 #292522;padding:22px;transition:transform .25s}.g-cta:hover{transform:translateY(-4px)}
+.g-cta b{font:800 30px/1 Manrope,sans-serif;letter-spacing:-.07em}.g-cta span{font:500 11px "DM Mono",monospace;letter-spacing:.1em}
+.g-more{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:38px}.g-more[hidden]{display:none}
+.g-more button{font:500 12px "DM Mono",monospace;letter-spacing:.1em;background:#292522;color:#F8F1E6;border:0;border-radius:3px;padding:17px 30px;cursor:pointer;box-shadow:6px 6px 0 #E9B99A;transition:.2s}.g-more button:hover{background:#E9652B;transform:translateY(-3px)}.g-more button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.g-more span{font:500 10px "DM Mono",monospace;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.lb-frame{background:#000;display:block}.lb-frame[hidden],.lb-video video[hidden]{display:none}
+.lb-frame iframe{display:block;width:100%;height:100%;border:0}
+.lb-frame.h{width:min(860px,calc(100vw - 400px));aspect-ratio:16/9}.lb-frame.v{height:min(calc(100vh - 48px),780px);aspect-ratio:9/16}.lb-frame.s{width:min(640px,calc(100vh - 48px),calc(100vw - 420px));aspect-ratio:1/1}
+.lb-client[hidden]{display:none}
+@keyframes gIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pf-ext{position:absolute;left:8px;bottom:8px;z-index:3;font:500 9px "DM Mono",monospace;letter-spacing:.08em;background:#E9652B;color:#fff;padding:5px 7px;border-radius:2px;pointer-events:none}
+.pf-layer{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#000;z-index:2}
+.g-media .pf-layer{opacity:1}.pf-prev{background:transparent}.pf-layer.pf-yt{top:-18%;height:136%}.pf-prev{pointer-events:none;object-fit:cover}.pf-player{object-fit:contain;z-index:4}
+.g-media{cursor:pointer}.g-media:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.g-media.previewing .g-play{opacity:0}.g-media.playing .g-play,.g-media.playing .g-dur,.g-media.playing .g-year{display:none}
+a.g-client:hover{color:var(--accent)}
+.lightbox{position:fixed;inset:0;z-index:50;background:rgba(24,21,19,.82);backdrop-filter:blur(8px);display:grid;place-items:center;padding:24px}
+.lightbox[hidden]{display:none}
+.lb-panel{background:#F5F0E6;border-radius:4px;box-shadow:14px 14px 0 #E9652B;display:grid;grid-template-columns:minmax(0,auto) 330px;max-width:min(1180px,100%);max-height:calc(100vh - 48px);overflow:hidden}
+.lb-video{background:#000;display:grid;place-items:center;min-width:0}.lb-video video{display:block;max-width:100%;max-height:calc(100vh - 48px)}
+.lb-panel.h{grid-template-columns:minmax(0,1fr) 300px}.lb-panel.h .lb-video video{width:100%}
+.lb-info{padding:30px 26px;display:flex;flex-direction:column;gap:12px;overflow:auto}
+.lb-info .g-chip{font-size:10px;margin:0}.lb-info h3{font:800 28px/1.05 Manrope,sans-serif;letter-spacing:-.06em;margin:0}.lb-info p{font-size:14px;color:#5E554D;margin:0}
+.lb-skills{display:flex;flex-wrap:wrap;gap:6px}.lb-skills span{font:9px "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);padding:5px 7px;border-radius:2px}
+.lb-client{margin-top:auto;display:inline-flex;align-self:flex-start;font:500 10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--accent);padding-bottom:3px}.lb-client:hover{color:var(--accent)}
+.lb-nav{display:flex;gap:8px}.lb-nav button,.lb-close{font:500 10px "DM Mono",monospace;letter-spacing:.1em;background:none;border:1px solid var(--text);color:var(--text);padding:9px 12px;border-radius:3px;cursor:pointer}
+.lb-nav button:hover,.lb-close:hover{background:var(--text);color:var(--bg)}
+.lb-close{position:fixed;top:18px;right:18px;background:#F5F0E6;z-index:51}
+@media(max-width:1000px){.g-tall{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:560px){.g-duo,.g-stack{gap:12px}.lb-frame.h,.lb-frame.v,.lb-frame.s{height:auto;width:100%}}
+@media(max-width:900px){.g-tall{grid-template-columns:repeat(3,minmax(0,1fr))}.g-wide{grid-template-columns:repeat(2,minmax(0,1fr))}.lb-panel,.lb-panel.h{grid-template-columns:1fr;overflow:auto}.lb-video video{max-height:62vh}}
+@media(max-width:560px){.g-tall{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.g-wide{grid-template-columns:1fr}.g-meta strong{font-size:13px}.cat-tab{padding:9px 11px;font-size:10px}.lightbox{padding:10px}.lb-info{padding:20px}}
+@media(prefers-reduced-motion:reduce){.g-card{animation:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">CARL<span>.</span>CREATIVES</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">MENU</button>
+<nav class="nav-links" id="navLinks"><a href="#showreel">Showreel</a><a href="#portfolio">Portfolio</a><a href="#work">Clients</a><a href="#services">Services</a><a href="#about">About</a><a class="nav-cta" href="#contact">LET'S TALK ↗</a></nav>
+</div>
+<div class="cat-bar"><nav class="wrap cat-inner" id="catNav" aria-label="Browse work by category"><span class="cat-label">BROWSE WORK ↘</span><a href="#ads" data-cat="ads">Ad Creatives / Meta Ads</a><a href="#podcast" data-cat="podcast">Podcasts</a><a href="#interview" data-cat="interview">Interview</a><a href="#organic" data-cat="organic">Organic Content</a><a href="#youtube" data-cat="youtube">YouTube</a></nav></div>
+</header>
+<main>
+<section class="hero" id="home" style="border-top:0"><div class="wrap hero-layout">
+<div class="hero-inner">
+<div class="eyebrow">Independent video editor · Philippines</div>
+<h1>Ideas in.<br><em>Impact out.</em></h1>
+<p class="hero-copy">I turn raw footage into videos people want to watch.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#showreel">WATCH THE SHOWREEL ▶</a><a class="btn btn-secondary" href="#work">EXPLORE MY WORK ↘</a></div>
+<div class="hero-meta">
+<div class="meta-item"><strong>1.5+</strong><span>Years professional experience</span></div>
+<div class="meta-item"><strong>Millions</strong><span>Combined views across all clients</span></div>
+<div class="meta-item"><strong>DaVinci</strong><span>Primary editing suite</span></div>
+</div>
+</div>
+<div class="hero-art" aria-label="Creative video editing collage">
+<div class="art-sticker">CUT TO<br>THE GOOD<br>PART <span>►</span></div>
+<div class="art-frame"><div class="frame-top"><span>CC / EDIT SUITE</span><span>● REC</span></div><div class="frame-window"><div class="sun-disc"></div><div class="frame-horizon"></div><video class="reel-peek" src="assets/video/showreel-loop.mp4" poster="assets/img/showreel-poster.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video><a class="frame-play" href="#showreel" aria-label="Watch the showreel">▶</a><div class="frame-caption">STORY<br>IN MOTION.</div></div><div class="timeline"><i></i><i></i><i></i><i></i><i></i><b></b></div><div class="frame-bottom"><span>01:24:08:12</span><span>COLOR · SOUND · STORY</span></div></div>
+<div class="art-orbit">CREATIVE<br>BY NATURE ↗</div><div class="art-spark">●</div>
+</div>
+</div></section>
+
+<section id="showreel"><div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow">Showreel 2026</div><h2>Edits that do<br>the talking.</h2></div><p class="section-intro">100 seconds of motion graphics and real client work — ad creatives, organic Reels, YouTube, podcasts and interviews, every move cut to the beat.</p></div>
+<div class="reel reveal">
+<div class="reel-frame">
+<div class="reel-sticker">PRESS<br>PLAY<br>►</div>
+<div class="frame-top"><span>CC / SHOWREEL_2026.MP4</span><span>● 01:40</span></div>
+<video id="reelVideo" controls autoplay muted loop playsinline preload="auto" poster="assets/img/showreel-poster.jpg">
+<source src="assets/video/showreel.mp4" type="video/mp4">
+</video>
+</div>
+<div class="reel-clients"><span class="tag">FEATURING</span><a class="tag" href="cc-kuya-rap" target="_blank" rel="noopener"><b>01</b> KUYA RAP ↗</a><a class="tag" href="cc-the-shofs" target="_blank" rel="noopener"><b>02</b> THE SHOFS ↗</a><a class="tag" href="cc-banks-capital" target="_blank" rel="noopener"><b>03</b> BANKS CAPITAL ↗</a><a class="tag" href="cc-ryze-digital-media" target="_blank" rel="noopener"><b>04</b> RYZE DIGITAL MEDIA ↗</a></div>
+</div>
+</div></section>
+
+<section id="results"><div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow">Experience in numbers</div><h2>Work that adds up.</h2></div><p class="section-intro">A snapshot of projects and results across agency work, creator channels, and digital content.</p></div>
+<div class="stats-grid reveal">
+<div class="stat"><strong>100+</strong><span class="stat-label">Ryze Digital Media</span><small>Projects across business, real estate, politics, ads and YouTube.</small></div>
+<div class="stat"><strong>600+</strong><span class="stat-label">Banks Capital</span><small>Reels, ads and YouTube videos combined.</small></div>
+<div class="stat"><strong>Millions</strong><span class="stat-label">Combined views · all clients</span><small>Total views added up across every client channel and campaign I have edited for, not a single video.</small></div>
+<div class="stat"><strong>51</strong><span class="stat-label">Mimi's Play Lab</span><small>YouTube videos edited for a children's channel.</small></div>
+</div>
+</div></section>
+
+<section id="portfolio"><div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow" id="catEyebrow">Portfolio · All work</div><h2>Pick a format.<br>Press play.</h2></div><p class="section-intro" id="catBlurb">Every edit in one place. Choose a category to see only that kind of work — hover to preview, click to watch with sound.</p></div>
+<div class="cat-tabs" id="catTabs" role="tablist" aria-label="Filter by category"></div>
+<div id="gallery"></div>
+<div class="g-more" hidden><button type="button" id="showMore">SHOW MORE ↓</button><span id="showCount" aria-live="polite"></span></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow">Selected projects</div><h2>Different stories.<br>One thoughtful edit.</h2></div><p class="section-intro">From fast-paced social content to long-form storytelling, explainers, and creator-led videos. Click a client to open their project page.</p></div>
+<div class="projects reveal">
+<a class="project" href="cc-kuya-rap" target="_blank" rel="noopener"><div class="project-top"><span class="project-type">01 / YouTube · Personal Finance <i class="project-year">2026</i></span><span class="project-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg></span></div><h3>Kuya Rap</h3><p>Edited motion-graphics-heavy YouTube videos on personal finance — clean timelines, animated explainers, app mockups, sponsorships and brand deals.</p><div class="project-thumbs"><img class="h" src="https://i.ytimg.com/vi/nVY7PiPAb20/hqdefault.jpg" alt="" loading="lazy"><img class="h" src="https://i.ytimg.com/vi/zw4ElbjCAFQ/hqdefault.jpg" alt="" loading="lazy"><img class="h" src="https://i.ytimg.com/vi/a6fBAOtBh28/hqdefault.jpg" alt="" loading="lazy"></div><div class="project-result">Editing support for <b>complex, multi-element productions</b>.</div><br><span class="project-open">View project ↗</span></a>
+<a class="project" href="cc-the-shofs" target="_blank" rel="noopener"><div class="project-top"><span class="project-type">02 / Lifestyle · Family Brand <i class="project-year">2025 – 2026</i></span><span class="project-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3"/><path d="M5 20c.5-4 2.8-6 7-6s6.5 2 7 6"/></svg></span></div><h3>The Shofs</h3><p>Edited Instagram Reels and YouTube videos for a lifestyle and family brand and their café, with attention to pacing, consistent color, and engaging short-form storytelling.</p><div class="project-thumbs"><img class="v" src="assets/img/sh-cafe-owners.jpg" alt="" loading="lazy"><img class="v" src="assets/img/sh-fiji-dad.jpg" alt="" loading="lazy"><img class="v" src="assets/img/sh-winter-drinks.jpg" alt="" loading="lazy"><img class="v" src="assets/img/sh-glasses.jpg" alt="" loading="lazy"></div><div class="project-result">Reels reached <b>thousands of views and engagements</b>.</div><br><span class="project-open">View project ↗</span></a>
+<a class="project" href="cc-mimis-play-lab" target="_blank" rel="noopener"><div class="project-top"><span class="project-type">03 / Children's YouTube <i class="project-year">2025 – 2026</i></span><span class="project-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span></div><h3>Mimi's Play Lab</h3><p>Edited high-energy children's videos from raw footage, shaping the pacing with sound effects, music, and visual elements. Also designed thumbnails in Canva and Photoshop.</p><div class="project-thumbs"><img class="h" src="https://i.ytimg.com/vi/-bAlIlyJSzQ/hqdefault.jpg" alt="" loading="lazy"><img class="h" src="https://i.ytimg.com/vi/IUXpnHaGqoc/hqdefault.jpg" alt="" loading="lazy"><img class="h" src="https://i.ytimg.com/vi/BXknVW4Kdss/hqdefault.jpg" alt="" loading="lazy"></div><div class="project-result"><b>51 YouTube videos</b> edited for the channel.</div><br><span class="project-open">View project ↗</span></a>
+<a class="project" href="cc-banks-capital" target="_blank" rel="noopener"><div class="project-top"><span class="project-type">04 / Agency · Social · Meta Ads <i class="project-year">2025 – 2026</i></span><span class="project-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 18V6l8 6 8-6v12"/><path d="M4 18h16"/></svg></span></div><h3>Banks Capital</h3><p>Produced organic content and Meta ads around crypto, online courses, YouTube automation, and news for Banks Academy, Gottlebe, Longevity Protokoll and Recruit Society. Also edited reaction and explainer videos with animation when needed.</p><div class="project-thumbs"><img class="v" src="assets/img/bc-gottlebe-vertical.jpg" alt="" loading="lazy"><img class="v" src="assets/img/bc-musikschule.jpg" alt="" loading="lazy"><img class="h" src="assets/img/bc-marina-story.jpg" alt="" loading="lazy"><img class="h" src="assets/img/bc-podcast.jpg" alt="" loading="lazy"></div><div class="project-result"><b>600+ Reels, ads &amp; YouTube videos</b> combined.</div><br><span class="project-open">View project ↗</span></a>
+<a class="project" href="cc-longevity-protokoll" target="_blank" rel="noopener"><div class="project-top"><span class="project-type">05 / YouTube · Science &amp; Health · via Banks Capital <i class="project-year">2025 – 2026</i></span><span class="project-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v14H4zM8 9l8 3-8 3z"/></svg></span></div><h3>Longevity Protokoll</h3><p>YouTube long-form videos and Shorts, plus content for an online course platform. Used animation and motion graphics to make complex scientific concepts easier to understand.</p><div class="project-thumbs"><img class="h" src="https://drive.google.com/thumbnail?id=1pscewvDbyoyKzVdf0EpltNBKGlF-0e06&sz=w480" alt="" loading="lazy"><img class="h" src="https://drive.google.com/thumbnail?id=1sb03qjWEx2T6JcTXolzOGMVghDh3LLZi&sz=w480" alt="" loading="lazy"><img class="v" src="https://drive.google.com/thumbnail?id=1Ie3WL1VPRUTkncYv_LJc9Ebw-FDE0pSn&sz=w320" alt="" loading="lazy"></div><div class="project-result"><b>Long-form, Shorts and Reels</b> for one science and health channel.</div><br><span class="project-open">View project ↗</span></a>
+<a class="project" href="cc-recruit-society" target="_blank" rel="noopener"><div class="project-top"><span class="project-type">06 / YouTube · Ads · via Banks Capital <i class="project-year">2026</i></span><span class="project-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><path d="M3 20c.4-3.6 2.4-5.4 6-5.4s5.6 1.8 6 5.4M16 6h5M16 10h5"/></svg></span></div><h3>Recruit Society</h3><p>Long-form YouTube stories, podcast clip Reels and Meta ads for a recruiting brand — warm grades, list graphics and motion-graphics-led short-form.</p><div class="project-thumbs"><img class="h" src="https://i.ytimg.com/vi/qzdOri5Ywdw/hqdefault.jpg" alt="" loading="lazy"><img class="v" src="assets/img/bc-recruit-mograph.jpg" alt="" loading="lazy"><img class="v" src="assets/img/bc-recruiting-ad.jpg" alt="" loading="lazy"><img class="h" src="assets/img/bc-10-dinge.jpg" alt="" loading="lazy"></div><div class="project-result">YouTube, Reels and <b>paid social</b> for one brand.</div><br><span class="project-open">View project ↗</span></a>
+<a class="project" href="cc-ryze-digital-media" target="_blank" rel="noopener"><div class="project-top"><span class="project-type">07 / Agency · Digital Media <i class="project-year">2024 – 2025</i></span><span class="project-icon"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6M7 17h8"/></svg></span></div><h3>Ryze Digital Media</h3><p>Edited projects across politics, business, real estate, mortgage, dog training, kitchens, advertising, online courses, and YouTube. Applied motion graphics, visual effects, and sound design to support clarity and retention.</p><div class="project-thumbs"><img class="s" src="assets/img/ry-titan-program.jpg" alt="" loading="lazy"><img class="v" src="assets/img/ry-abe-keys.jpg" alt="" loading="lazy"><img class="v" src="assets/img/ry-production-reel.jpg" alt="" loading="lazy"><img class="h" src="assets/img/ry-testimonial.jpg" alt="" loading="lazy"></div><div class="project-result"><b>100+ projects</b> · Helped support a client Instagram audience of <b>3,000+ followers</b>.</div><br><span class="project-open">View project ↗</span></a>
+</div>
+<p class="note">Project figures and outcomes are based on the experience listed in my résumé. Some projects were completed as part of agency or client teams.</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow">What I do</div><h2>From raw footage<br>to ready to publish.</h2></div><p class="section-intro">A flexible editing skill set for creators, businesses, and teams that need dependable video support.</p></div>
+<div class="services reveal">
+<article class="service"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><h3>YouTube & Long-form</h3><p>Story structure, pacing, retention-focused edits, and clear visual flow.</p></article>
+<article class="service"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10 5h4M11 18.5h2"/></svg><h3>Short-form & Reels</h3><p>Hooks, captions, rhythm, and social-first edits for Reels and Shorts.</p></article>
+<article class="service"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM7 10h10M7 14h6"/></svg><h3>Ads & Promotions</h3><p>Brand-led edits that communicate products, offers, and messages clearly.</p></article>
+<article class="service"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg><h3>UGC & Podcasts</h3><p>Creator-led content, conversations, interviews, and course material.</p></article>
+<article class="service"><svg viewBox="0 0 24 24"><path d="M4 18L18 4M8 4h10v10M4 8v12h12"/></svg><h3>Motion Graphics</h3><p>Titles, animation, and visual explanations that support the message.</p></article>
+<article class="service"><svg viewBox="0 0 24 24"><path d="M4 14V10M8 18V6M12 21V3M16 17V7M20 14V10"/></svg><h3>Sound & Finishing</h3><p>Sound design, music selection, color correction, grading, and subtitles.</p></article>
+</div></div></section>
+
+<section id="about"><div class="wrap about-grid">
+<div class="about-side">
+<div class="about-mark reveal"><span class="mono">CARL CREATIVES / VIDEO EDITOR</span><strong>Good stories deserve to be told well.</strong><span class="mono">PHILIPPINES · AVAILABLE FOR REMOTE WORK</span></div>
+<div class="channel-cards reveal">
+<a class="channel-card" href="https://www.youtube.com/@VisageGaming" target="_blank" rel="noopener"><small>Where it started · Minecraft</small><strong>Visage Gaming ↗</strong><span>80 videos · datapacks &amp; devlogs</span><i class="cc-mark cc-visage" aria-hidden="true"></i></a>
+<a class="channel-card" href="https://www.youtube.com/@heavenlyplays6737/featured" target="_blank" rel="noopener"><small>Gaming edits · GTA V</small><strong>Heavenly Plays ↗</strong><span>Builds, outfits &amp; montages</span><i class="cc-mark cc-heavenly" aria-hidden="true"></i></a>
+</div>
+</div>
+<div class="about-text reveal"><div class="eyebrow">A little about me</div><h2>Hey, I'm Carl.</h2>
+<p>I'm a freelance video editor with over 1.5 years of professional experience and several years of editing YouTube videos as a hobby. I've worked with agencies, creators, and brands across different formats and industries.</p>
+<p>It started with my own gaming channels. On <a class="inline-link" href="https://www.youtube.com/@VisageGaming" target="_blank" rel="noopener">Visage Gaming</a> I built Minecraft datapacks and command contraptions, then filmed and edited the showcases and devlogs myself. On <a class="inline-link" href="https://www.youtube.com/@heavenlyplays6737/featured" target="_blank" rel="noopener">Heavenly Plays</a> I cut GTA V Online builds, outfit guides and cinematic montages. Those years of editing for fun taught me pacing, sound and what keeps people watching, and they turned into the work I do for clients today.</p>
+<p>My approach combines storytelling, pacing, sound design, and visual polish. I aim to be more than an editor behind the timeline—a reliable creative partner who helps take production off your plate so you can focus on creating and publishing consistently.</p>
+<div class="skill-list"><span class="tag">STORYTELLING & HOOKS</span><span class="tag">MOTION GRAPHICS</span><span class="tag">SOUND DESIGN</span><span class="tag">COLOR GRADING</span><span class="tag">YOUTUBE & INSTAGRAM</span><span class="tag">FAST TURNAROUNDS</span></div>
+<div class="tools">
+<div class="tool"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>DaVinci Resolve</div>
+<div class="tool"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 8h8v8H8z"/></svg>Photoshop</div>
+<div class="tool"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>Canva</div>
+<div class="tool"><svg viewBox="0 0 24 24"><path d="M4 12h3l2-6 4 12 2-6h5"/></svg>CapCut</div>
+<div class="tool"><svg viewBox="0 0 24 24"><path d="M4 18V6l8 6 8-6v12"/></svg>Epidemic Sound</div>
+</div>
+</div></div></section>
+
+<section id="process"><div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow">The workflow</div><h2>Clear from start<br>to finish.</h2></div><p class="section-intro">A simple collaborative process keeps projects organized and expectations aligned.</p></div>
+<div class="process reveal">
+<article class="step"><span class="number">01 / DISCOVER</span><h3>We talk</h3><p>Goals, references, deliverables, and timeline.</p></article>
+<article class="step"><span class="number">02 / ALIGN</span><h3>Set direction</h3><p>I review the footage and agree on the creative approach.</p></article>
+<article class="step"><span class="number">03 / EDIT</span><h3>Build the story</h3><p>I shape the footage with pacing, sound, and visuals.</p></article>
+<article class="step"><span class="number">04 / DELIVER</span><h3>Final polish</h3><p>We refine with feedback and prepare the final export.</p></article>
+</div></div></section>
+
+<section id="contact" style="border-bottom:0"><div class="wrap"><div class="cta-panel reveal">
+<div><div class="eyebrow">Have a project in mind?</div><h2>Let's make something worth watching.</h2><p>Need a consistent editing partner for your channel, brand, or next campaign? Let's talk about what you're building.</p></div>
+<a class="btn" href="mailto:cjbelardo.creatives@gmail.com?subject=Video%20Editing%20Inquiry">EMAIL ME ↗</a>
+</div></div></section>
+</main>
+<footer><div class="wrap footer-inner">
+<a class="brand" href="#home">CARL<span>.</span>CREATIVES</a><span>© <span id="year"></span> Carl Creatives</span>
+<div class="footer-links"><a href="https://www.linkedin.com/in/joshua-belardo/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:cjbelardo.creatives@gmail.com">Email ↗</a></div>
+</div></footer>
+<script src="assets/portfolio.js?v=20261223d"></script>
+<script>
+/* ---- Portfolio gallery: category menu, filter tabs, mosaic, hover previews, inline players ---- */
+(function(){
+  const cats = window.CATEGORIES, all = window.PORTFOLIO, clients = window.CLIENTS, PF = window.PF;
+  const tabs = document.getElementById('catTabs'), gallery = document.getElementById('gallery');
+  const blurb = document.getElementById('catBlurb'), eyebrow = document.getElementById('catEyebrow');
+  const fmtName = {v:'9:16', h:'16:9', s:'1:1'};
+  const MOSAIC = ['all', 'ads'];                 // these views use the staggered mosaic; the rest keep the tidy grid
+  let current = 'all', list = all;
+  const count = id => id === 'all' ? all.length : all.filter(v => v.cats.includes(id)).length;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  tabs.innerHTML = [{id:'all', label:'All work'}].concat(cats).map(c =>
+    `<button class="cat-tab" role="tab" data-cat="${c.id}">${esc(c.label)}<b>${count(c.id)}</b></button>`).join('');
+  document.querySelectorAll('#catNav a').forEach(a => a.insertAdjacentHTML('beforeend', `<b>${count(a.dataset.cat)}</b>`));
+
+  /* take one item from each group in turn, so no client or brand fills the top of the page */
+  function interleave(items, keyOf, keyOrder){
+    const groups = new Map();
+    (keyOrder || []).forEach(k => groups.set(k, []));
+    items.forEach(v => { const k = keyOf(v); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(v); });
+    const qs = [...groups.values()].filter(q => q.length), out = [];
+    while (qs.some(q => q.length)) qs.forEach(q => { if (q.length) out.push(q.shift()); });
+    return out;
+  }
+  const best = (a, b) => ((b.star ? 1 : 0) - (a.star ? 1 : 0)) || (b.year - a.year);
+  function ordered(cat){
+    if (cat === 'all') {
+      const out = interleave(all.slice().sort(best), v => v.client, Object.keys(clients));
+      const a = out.findIndex(v => v.id === 'sh-cafe-owners'), b = out.findIndex(v => v.id === 'ry-michael-ad1');   // hand-placed swap
+      if (a > -1 && b > -1) [out[a], out[b]] = [out[b], out[a]];
+      return out;
+    }
+    const items = all.filter(v => v.cats.includes(cat)).sort(best);
+    return cat === 'ads' ? interleave(items, v => v.brand) : items.sort(PF.byNewest);
+  }
+
+  function card(v, i){
+    const c = clients[v.client];
+    return `<article class="g-card ${v.fmt}${v.star ? ' star' : ''}" data-i="${i}" style="animation-delay:${Math.min(i, 12) * 35}ms">
+      <div class="g-media" data-brand="${esc(v.brand)}" tabindex="0" role="button" aria-label="Play ${esc(v.title)}"><img src="${PF.poster(v)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="g-play">▶</span>${v.dur ? `<span class="g-dur">${v.dur}</span>` : ''}<span class="g-year">${v.year}</span></div>
+      <span class="g-meta"><span class="g-chip">${esc(v.kind)} · ${esc(v.brand)}</span><strong>${esc(v.title)}</strong>${v.stat ? `<em class="g-stat">${esc(v.stat)}</em>` : ""}${c.page ? `<a class="g-client" href="${c.page}" target="_blank" rel="noopener">${esc(c.name)} ↗</a>` : `<span class="g-client">${esc(c.name)}</span>`}</span></article>`;
+  }
+  function render(cat){
+    current = cat;
+    list = ordered(cat);
+    const c = cats.find(x => x.id === cat);
+    eyebrow.textContent = 'Portfolio · ' + (c ? c.label : 'All work');
+    blurb.textContent = c ? c.blurb : 'Every edit in one place. Choose a category to see only that kind of work — hover to preview, click to watch with sound.';
+    tabs.querySelectorAll('.cat-tab').forEach(b => { const on = b.dataset.cat === cat; b.classList.toggle('active', on); b.setAttribute('aria-selected', on); });
+    document.querySelectorAll('#catNav a').forEach(a => a.classList.toggle('active', a.dataset.cat === cat));
+    const bar = document.getElementById('catNav'), act = bar.querySelector('a.active');
+    if (act) bar.scrollLeft = act.offsetLeft - (bar.clientWidth - act.offsetWidth) / 2; else bar.scrollLeft = 0;
+    if (MOSAIC.includes(cat)) {
+      wasWide = wideScreen(); drawMosaic(1);
+    } else {
+      pages = []; rows = 2;
+      const tall = [], wide = [];
+      list.forEach((v, i) => (v.fmt === 'h' ? wide : tall).push(card(v, i)));
+      gallery.innerHTML =
+        (tall.length ? `<div class="g-group"><div class="g-head">VERTICAL &amp; SQUARE — ${tall.length}</div><div class="g-grid g-tall">${tall.join('')}</div></div>` : '') +
+        (wide.length ? `<div class="g-group"><div class="g-head">WIDESCREEN — ${wide.length}</div><div class="g-grid g-wide">${wide.join('')}</div></div>` : '');
+      bindCards(gallery); trimGrids();
+    }
+  }
+  /* ---- gapless mosaic ----
+     Cards are grouped into blocks that are the same height on both sides: one 16:9 card, a pair of 9:16s, a pair of 1:1s,
+     or 9:16 + 1:1 next to 1:1 + 9:16. Blocks are dealt into two lanes so both end level; CSS stretches the last few pixels. */
+  const GAP = 18, wideScreen = () => window.innerWidth > 820;
+  function blocks(items){
+    const out = [], V = [], S = [];
+    const add = (type, ...it) => out.push({ type, it });
+    items.forEach(e => {
+      if (e.v.fmt === 'h') return add('h', e);
+      (e.v.fmt === 'v' ? V : S).push(e);
+      if (V.length >= 2 && S.length >= 2) add('mix', V.shift(), S.shift(), S.shift(), V.shift());
+      else if (V.length >= 2) add('pair', V.shift(), V.shift());
+      else if (S.length >= 2 && !V.length) add('pair', S.shift(), S.shift());
+    });
+    return { out, left: V.concat(S) };
+  }
+  function measure(b, lane){             // estimated height, used only to balance the lanes
+    const one = (lane - GAP) / 2, lines = (e, w) => Math.ceil(e.v.title.length * 7.6 / (w - 26)) * 18;
+    const H = (e, w) => (w - 20) * (e.v.fmt === 'h' ? 9 / 16 : e.v.fmt === 'v' ? 16 / 9 : 1) + 66 + lines(e, w);
+    if (b.type === 'h') return H(b.it[0], lane);
+    if (b.type === 'pair') return Math.max(...b.it.map(e => H(e, one)));
+    if (b.type === 'lone') return H(b.it[0], one);
+    return Math.max(H(b.it[0], one) + H(b.it[1], one), H(b.it[2], one) + H(b.it[3], one)) + GAP;
+  }
+  function balance(bs, lane){            // best left/right split: level bottoms first, original order second
+    const h = bs.map(b => measure(b, lane) + GAP), n = bs.length; let best = null;
+    for (let m = 0; m < 1 << (n - 1); m++) {
+      const y = [0, 0], top = []; let slip = 0;
+      for (let i = 0; i < n; i++) { const s = m >> i & 1; top[i] = y[s]; y[s] += h[i]; if (i && top[i] < top[i - 1]) slip += top[i - 1] - top[i]; }
+      const diff = Math.abs(y[0] - y[1]), score = diff + slip * .06;
+      if (!best || score < best.score) best = { score, diff, m };
+    }
+    return best;
+  }
+  function paginate(items){
+    const two = wideScreen(), lane = two ? (gallery.clientWidth - GAP) / 2 : gallery.clientWidth, pages = [];
+    let { out, left } = blocks(items);
+    left.forEach(e => out.push({ type: 'lone', it: [e] }));
+    const size = bs => bs.reduce((s, b) => s + b.it.length, 0);
+    while (out.length) {
+      let pick = null;
+      if (!two) { let k = 1; while (k < out.length && size(out.slice(0, k)) < 8) k++; if (size(out.slice(k)) < 4) k = out.length; pick = { k }; }
+      else if (size(out) <= 18) pick = { k: out.length, ...balance(out, lane) };
+      else for (let k = 5; k <= Math.min(11, out.length); k++) {
+        const c = size(out.slice(0, k)); if (c < 10 || c > 15 || size(out.slice(k)) < 8) continue;
+        const b = balance(out.slice(0, k), lane); if (!pick || b.score < pick.score) pick = { k, ...b };
+      }
+      pick = pick || { k: out.length, ...balance(out, lane) };
+      const bs = out.splice(0, pick.k);
+      const first = pick.m & 1;           // the first video always sits top left
+      pages.push(two ? [bs.filter((_, i) => (pick.m >> i & 1) === first), bs.filter((_, i) => (pick.m >> i & 1) !== first)] : [bs]);
+    }
+    return pages;
+  }
+  const cta = '<a class="g-cta" href="#contact"><b>Yours could be next.</b><span>LET\'S TALK ↗</span></a>';
+  const pageHtml = lanes => `<div class="g-page${lanes.length < 2 ? ' one' : ''}">${lanes.map(l => `<div class="g-lane">${l.map(b => {
+    const c = b.it.map(e => card(e.v, e.i));
+    if (b.type === 'h') return c[0];
+    const sides = b.type === 'mix' ? [c[0] + c[1], c[2] + c[3]] : b.type === 'lone' ? [c[0], cta] : c;
+    return `<div class="g-duo">${sides.map(s => `<div class="g-stack">${s}</div>`).join('')}</div>`;
+  }).join('')}</div>`).join('')}</div>`;
+
+  let pages = [], shown = 1, rows = 2, wasWide = wideScreen();
+  const more = document.getElementById('showMore'), moreCount = document.getElementById('showCount');
+  const bindCards = root => root.querySelectorAll('.g-card').forEach(el => PF.attach(el.querySelector('.g-media'), list[+el.dataset.i]));
+  function updateMore(){
+    const vis = [...gallery.querySelectorAll('.g-card')].filter(c => !c.classList.contains('g-off')).length, done = vis >= list.length;
+    more.parentNode.hidden = done && (pages.length ? shown < 2 : rows <= 2);
+    more.textContent = done ? 'SHOW LESS ↑' : 'SHOW MORE ↓'; more.dataset.done = done ? '1' : '';
+    moreCount.textContent = `Showing ${vis} of ${list.length}`;
+  }
+  function trimGrids(){                  // tidy categories: whole rows only
+    gallery.querySelectorAll('.g-grid').forEach(g => { const n = getComputedStyle(g).gridTemplateColumns.split(' ').length * rows; [...g.children].forEach((c, i) => c.classList.toggle('g-off', i >= n)); });
+    updateMore();
+  }
+  function drawMosaic(n){
+    pages = paginate(list.map((v, i) => ({ v, i }))); shown = Math.min(n, pages.length);
+    gallery.innerHTML = `<div class="g-mosaic">${pages.slice(0, shown).map(pageHtml).join('')}</div>`;
+    bindCards(gallery); updateMore();
+  }
+  more.addEventListener('click', () => {
+    if (more.dataset.done) { if (pages.length) drawMosaic(1); else { rows = 2; trimGrids(); } document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' }); return; }
+    if (!pages.length) { rows += 2; return trimGrids(); }
+    const box = gallery.querySelector('.g-mosaic'); box.insertAdjacentHTML('beforeend', pageHtml(pages[shown++])); bindCards(box.lastElementChild); updateMore();
+  });
+  let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(() => {
+    if (!pages.length) return trimGrids();
+    if (wideScreen() !== wasWide) { wasWide = wideScreen(); drawMosaic(1); }
+  }, 150); });
+  // menu + tabs
+  function go(cat, scroll){ render(cat); history.replaceState(null, '', cat === 'all' ? '#portfolio' : '#' + cat); if (scroll) document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'}); }
+  tabs.addEventListener('click', e => { const b = e.target.closest('.cat-tab'); if (b) go(b.dataset.cat, false); });
+  document.querySelectorAll('#catNav a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); go(a.dataset.cat, true); }));
+  const start = location.hash.slice(1);
+  if (cats.some(c => c.id === start)) { render(start); setTimeout(() => document.getElementById('portfolio').scrollIntoView(), 60); } else render('all');
+})();
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menuBtn'),nav=document.getElementById('navLinks');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open?'true':'false')});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>

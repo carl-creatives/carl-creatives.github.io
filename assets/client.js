@@ -1,6 +1,6 @@
 // Client pages: header video, edits grouped by category (from assets/portfolio.js), reveal + one-video-at-a-time.
 (function () {
-  const PF = window.PF; if (PF) PF.root = '../';
+  const PF = window.PF;
   const main = document.querySelector('main[data-client]');
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const fmtName = { v: '9:16', h: '16:9', s: '1:1' };
@@ -52,7 +52,7 @@
       return these.length ? `<div class="edits edits-${f}">${these.map(cardHtml).join('')}</div>` : '';
     }).join('');
     out.innerHTML = groups.map((g, gi) => `<div class="cat-group" id="cat-${g.c.id}">
-        <div class="cat-group-head reveal"><span class="cat-num">0${gi + 1} / ${String(g.items.length).padStart(2, '0')}</span><h3>${esc(g.c.label)}</h3><p>${esc(g.c.blurb)}</p><a href="../index.html#${g.c.id}" class="cat-all">All ${esc(g.c.short)} work ↗</a></div>
+        <div class="cat-group-head reveal"><span class="cat-num">0${gi + 1} / ${String(g.items.length).padStart(2, '0')}</span><h3>${esc(g.c.label)}</h3><p>${esc(g.c.blurb)}</p><a href="cc-home#${g.c.id}" class="cat-all">All ${esc(g.c.short)} work ↗</a></div>
         ${rows(g.items)}</div>`).join('');
   }
 

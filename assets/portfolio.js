@@ -20,13 +20,13 @@ window.CATEGORIES = [
 ];
 /* Listed newest client first — the home page uses this order. `parent` = agency the work came through. */
 window.CLIENTS = {
-  kr: { name: 'Kuya Rap',            page: 'clients/kuya-rap.html',           years: '2026' },
-  sh: { name: 'The Shofs',           page: 'clients/the-shofs.html',          years: '2025 – 2026' },
-  mp: { name: "Mimi's Play Lab",     page: 'clients/mimis-play-lab.html',     years: '2025 – 2026' },
-  bc: { name: 'Banks Capital',       page: 'clients/banks-capital.html',      years: '2025 – 2026' },
-  lp: { name: 'Longevity Protokoll', page: 'clients/longevity-protokoll.html', years: '2025 – 2026', parent: 'bc' },
-  rs: { name: 'Recruit Society',     page: 'clients/recruit-society.html',    years: '2026', parent: 'bc' },
-  ry: { name: 'Ryze Digital Media',  page: 'clients/ryze-digital-media.html', years: '2024 – 2025' },
+  kr: { name: 'Kuya Rap',            page: 'cc-kuya-rap',           years: '2026' },
+  sh: { name: 'The Shofs',           page: 'cc-the-shofs',          years: '2025 – 2026' },
+  mp: { name: "Mimi's Play Lab",     page: 'cc-mimis-play-lab',     years: '2025 – 2026' },
+  bc: { name: 'Banks Capital',       page: 'cc-banks-capital',      years: '2025 – 2026' },
+  lp: { name: 'Longevity Protokoll', page: 'cc-longevity-protokoll', years: '2025 – 2026', parent: 'bc' },
+  rs: { name: 'Recruit Society',     page: 'cc-recruit-society',    years: '2026', parent: 'bc' },
+  ry: { name: 'Ryze Digital Media',  page: 'cc-ryze-digital-media', years: '2024 – 2025' },
   fc: { name: 'Fitness creator',     page: '',                                years: '2025' }
 };
 window.PORTFOLIO = [
@@ -225,7 +225,7 @@ window.PORTFOLIO = [
 
 /* helpers shared by the home page and the client pages */
 window.PF = {
-  root: '',                                    // client pages set this to '../'
+  root: '',
   cdn: 'https://carl-videos.cjbelardo-creatives.workers.dev/',                                     // Cloudflare R2 public bucket URL, e.g. 'https://pub-xxxx.r2.dev/' (entries with cdn: 1 play from here)
   poster(v) {
     if (v.img) return this.root + 'assets/img/' + v.id + '.jpg';
@@ -308,3 +308,10 @@ document.addEventListener('pf:play', e => {
   });
   document.querySelectorAll('video').forEach(x => { if (!x.closest('.playing') && !x.muted) x.pause(); });
 });
+
+// Page links have no ".html" (the live site shows /cc-home, /cc-kuya-rap ...). GitHub Pages resolves those itself;
+// this adds the ending back when the pages are opened straight from the folder on a computer.
+if (location.protocol === 'file:') document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href^="cc-"]');
+  if (a) a.setAttribute('href', a.getAttribute('href').replace(/^(cc-[\w-]+)(?=#|$)/, '$1.html'));
+}, true);

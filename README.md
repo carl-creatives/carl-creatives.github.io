@@ -1,19 +1,25 @@
 # Carl Creatives — portfolio website
 
-Static site, no build step. Open `index.html` in a browser, or publish the folder with GitHub Pages
+Static site, no build step. Open `cc-home.html` in a browser, or publish the folder with GitHub Pages
 (`_build` is excluded by `.gitignore`).
 
 ```
-index.html                 home page: showreel, category menu + mosaic gallery, client cards
-clients/*.html             one page per client (edits grouped by category, newest first, header video)
+cc-home.html               home page: showreel, category menu + mosaic gallery, client cards
+cc-<client>.html           one page per client (edits grouped by category, newest first, header video)
 assets/portfolio.js        THE LIST OF EVERY VIDEO - gallery and client pages are built from it
 assets/video/showreel.mp4  the motion-graphics showreel (1:40, 1080p)
 assets/video/*.mp4         the few edits that are not on Google Drive (Shofs Reels, Musikschule, ...)
 assets/hero/*.mp4          looping header clips for the client pages
 assets/img/*.jpg           posters / thumbnails
 assets/client.css|js       shared styles + script for client pages
+index.html                 forwards the bare address to cc-home
+carl-creatives-portfolio/  forwards the old addresses (shared before the rename) to the new ones - keep it
 _build/                    scripts that regenerate the reel and the 1080p videos (not published)
 ```
+
+## Addresses
+The repository is named `carl-creatives.github.io`, so pages sit right after the domain: `carl-creatives.github.io/cc-home`,
+`/cc-kuya-rap` and so on. The file name is the address (without `.html`). Link between pages as `cc-kuya-rap`, no ending.
 
 ## Where the videos play from
 Every edit plays **inside its own card** (no popups) and plays muted from the start (the hook/intro) on hover.
