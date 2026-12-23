@@ -44,7 +44,7 @@ window.PORTFOLIO = [
 
   // ---------- The Shofs ----------
   { id: 'sh-whose-job', client: 'sh', brand: 'The Shofs', cats: ['organic'], fmt: 'v', img: 1, ig: 'https://www.instagram.com/reel/DYw_1GUNSi6/', dur: '1:23', kind: 'Instagram Reel', year: 2026, star: true,
-    title: 'Whose job is it?', desc: 'A quick-fire chore quiz between mum and daughter, with an on-screen score, big captions and a punchline ending.', skills: ['Hook title', 'On-screen score', 'Captions'] },
+    title: 'Whose job is it?', desc: 'A quick-fire chore quiz between mom and daughter, with an on-screen score, big captions and a punchline ending.', skills: ['Hook title', 'On-screen score', 'Captions'] },
   { id: 'sh-cafe-owners', client: 'sh', brand: 'Karmic Grounds', cats: ['organic'], fmt: 'v', img: 1, dur: '0:54', kind: 'Behind the scenes', year: 2026, star: true,
     title: 'Another week as café owners', desc: 'Run-and-gun B-roll stitched into a week behind the counter at Karmic Grounds.', skills: ['B-roll', 'Voice-led edit'] },
   { id: 'sh-winter-drinks', client: 'sh', brand: 'Karmic Grounds', cats: ['organic'], fmt: 'v', img: 1, dur: '0:51', kind: 'Product launch', year: 2026,
