@@ -70,3 +70,7 @@ The home page and the client pages share one gallery: `assets/gallery.js` + `ass
 the categories of their own videos, so adding a video to `assets/portfolio.js` is enough.
 Thumbnails are `assets/img/<id>.jpg`: pick a frame with a clear face or product, not mid-animation. After replacing one, raise `imgV` in
 `assets/portfolio.js` (and the `?v=` on the client cards in `cc-home.html`).
+
+## Browser tab icon
+`assets/brand/favicon.svg` holds both color sets: Night cut in light mode, Orange and white in dark mode. The two PNGs (older browsers,
+phone home screens) cannot switch, so they are Orange and white. After a change, raise `?v=` on the icon links in every `cc-*.html`.

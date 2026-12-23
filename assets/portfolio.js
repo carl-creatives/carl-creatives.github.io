@@ -330,3 +330,12 @@ if (location.protocol === 'file:') document.addEventListener('click', e => {
   const a = e.target.closest && e.target.closest('a[href^="cc-"]');
   if (a) a.setAttribute('href', a.getAttribute('href').replace(/^(cc-[\w-]+)(?=#|$)/, '$1.html'));
 }, true);
+
+/* Browser tab icon: Night cut in light mode, Orange and white in dark mode. The switch itself is inside favicon.svg;
+   a separate address per mode stops browsers from showing the other mode's saved icon, and updates open tabs at once. */
+(function () {
+  const icon = document.querySelector('link[rel="icon"][type="image/svg+xml"]'), dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)');
+  if (!icon || !dark) return;
+  const base = icon.getAttribute('href'), set = () => icon.setAttribute('href', base + (dark.matches ? '&dark' : '&light'));
+  set(); if (dark.addEventListener) dark.addEventListener('change', set);
+})();
