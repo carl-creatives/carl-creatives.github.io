@@ -145,3 +145,4 @@ footer{padding:30px 0;color:var(--muted);font-size:11px}.footer-inner{display:fl
 .pf-box .pf-player{object-fit:contain}.pf-box .pf-prev{object-fit:cover}
 .pf-layer.pf-yt{top:-18%;height:136%}
 .pf-prev{background:transparent}
+.pf-ext{position:absolute;left:8px;bottom:8px;z-index:3;font:500 10px "DM Mono",monospace;letter-spacing:.08em;background:#E9652B;color:#fff;padding:5px 8px;border-radius:2px;pointer-events:none}

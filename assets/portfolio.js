@@ -4,6 +4,7 @@
    Where a video plays from (pick one):
      gd: '<Google Drive file id>'  -> plays in Google Drive's player (file must be shared "Anyone with the link")
      yt: '<YouTube video id>'      -> plays in YouTube's player
+     ig: '<Instagram reel link>'   -> opens on Instagram (for reels that can't play on other sites)
      (neither)                     -> plays assets/video/<id>.mp4 from this site
    Poster: assets/img/<id>.jpg if `img: 1`, otherwise the Drive / YouTube thumbnail.
    Hover: the video itself plays muted from 0:00 (YouTube: a muted player from 0:00).
@@ -42,6 +43,8 @@ window.PORTFOLIO = [
     title: 'Content recycling explainer', desc: 'A timeline-to-vertical animation showing one long video becoming TikToks, Reels and Shorts.', skills: ['Animation', 'Explainer'] },
 
   // ---------- The Shofs ----------
+  { id: 'sh-whose-job', client: 'sh', brand: 'The Shofs', cats: ['organic'], fmt: 'v', img: 1, ig: 'https://www.instagram.com/reel/DYw_1GUNSi6/', dur: '1:23', kind: 'Instagram Reel', year: 2026, star: true,
+    title: 'Whose job is it?', desc: 'A quick-fire chore quiz between mum and daughter, with an on-screen score, big captions and a punchline ending.', skills: ['Hook title', 'On-screen score', 'Captions'] },
   { id: 'sh-cafe-owners', client: 'sh', brand: 'Karmic Grounds', cats: ['organic'], fmt: 'v', img: 1, dur: '0:54', kind: 'Behind the scenes', year: 2026, star: true,
     title: 'Another week as café owners', desc: 'Run-and-gun B-roll stitched into a week behind the counter at Karmic Grounds.', skills: ['B-roll', 'Voice-led edit'] },
   { id: 'sh-winter-drinks', client: 'sh', brand: 'Karmic Grounds', cats: ['organic'], fmt: 'v', img: 1, dur: '0:51', kind: 'Product launch', year: 2026,
@@ -234,7 +237,7 @@ window.PF = {
   /* a real video file (played in our own <video> player, full 1080p) - R2 first, then files in this repo */
   file(v) {
     if (v.cdn && this.cdn) return this.cdn + v.id + '.mp4';
-    return !v.gd && !v.yt ? this.root + 'assets/video/' + v.id + '.mp4' : '';
+    return !v.gd && !v.yt && !v.ig ? this.root + 'assets/video/' + v.id + '.mp4' : '';
   },
   embed(v, autoplay) {
     if (v.yt) return 'https://www.youtube-nocookie.com/embed/' + v.yt + '?rel=0&modestbranding=1&playsinline=1&vq=hd1080' + (autoplay ? '&autoplay=1' : '');
@@ -249,6 +252,14 @@ window.PF = {
      box = the card's media area (position: relative, holds the poster). */
   attach(box, v) {
     const self = this, canHover = window.matchMedia('(hover: hover)').matches;
+    if (v.ig) {      // Instagram blocks playback of this reel on other sites, so the card opens it on Instagram
+      const tag = document.createElement('span'); tag.className = 'pf-ext'; tag.textContent = 'INSTAGRAM ↗'; box.appendChild(tag);
+      box.setAttribute('role', 'link'); box.setAttribute('aria-label', 'Watch on Instagram: ' + v.title);
+      const go = () => window.open(v.ig, '_blank', 'noopener');
+      box.addEventListener('click', go);
+      box.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+      return;
+    }
     let pv = null, timer = null;
     const clear = () => { clearTimeout(timer); if (pv) { if (pv.pause) pv.pause(); pv.remove(); pv = null; } box.classList.remove('previewing'); };
     if (canHover) {
